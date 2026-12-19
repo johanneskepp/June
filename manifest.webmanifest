@@ -1,0 +1,23 @@
+{
+  "name": "June",
+  "short_name": "June",
+  "description": "Movement for people who live with pain. A daily check-in, a personal day score and a gentle workout built for today.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3ebe5",
+  "theme_color": "#d9a3a9",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "icons/shot-1.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Your day score" },
+    { "src": "icons/shot-2.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "A workout built for today" },
+    { "src": "icons/shot-3.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Your month in colour" }
+  ]
+}

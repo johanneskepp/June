@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>June</title>
+<meta name="description" content="June: skonsam träning för dig som lever med värk. Dagsform, anpassade pass, dagbok och rapport till vården.">
+<meta name="theme-color" content="#d9a3a9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="June">
+<meta property="og:title" content="June">
+<meta property="og:description" content="Movement for people who live with pain.">
+<meta property="og:image" content="icons/og.png">
+<style>@font-face{font-family:'Fredoka';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/fredoka-latin-500-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/fredoka-latin-ext-500-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/fredoka-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/fredoka-latin-ext-600-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/fredoka-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/fredoka-latin-ext-700-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/nunito-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/nunito-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/nunito-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/nunito-latin-ext-600-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/nunito-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/nunito-latin-ext-700-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/nunito-latin-800-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/nunito-latin-ext-800-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/instrument-serif-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/instrument-serif-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/instrument-serif-latin-400-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/instrument-serif-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+</style>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3ebe5,#2a2121);--bg2:light-dark(#efe1da,#362a29);
+--card:light-dark(#fcf7f2,#3a2e2c);--ink:light-dark(#3d302b,#f0ebde);--soft:light-dark(#7a6b60,#c4b8a8);
+--choc:#4e3f38;--blue:#e2b9bc;--olive:#b0838a;--cream:#f7f0e8;--line:light-dark(#eddcd6,#4d3d3b);
+--pk1:light-dark(#dfa3ab,#5b3f43);--pk2:light-dark(#e8b8bc,#523a3d);--pk3:light-dark(#f0cfcd,#4a3437);--cl:light-dark(rgba(255,255,255,.42),rgba(255,235,235,.09));--cl2:light-dark(rgba(255,255,255,.35),rgba(255,235,235,.05));--blush:light-dark(#f4e0dd,#45333a);
+--day:#d9a3a9;--dayInk:#3d2a2c;
+--sel:light-dark(#4e3f38,#f0ede2);--selink:light-dark(#f0ede2,#4e3f38);
+--sh:0 1px 0 light-dark(rgba(255,255,255,.7),rgba(255,255,255,.04)) inset,0 14px 34px light-dark(rgba(78,63,56,.10),rgba(0,0,0,.35))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:radial-gradient(90% 35% at 50% 0%,light-dark(#f3dcdb,#3a2a2c),transparent 75%),radial-gradient(70% 45% at 20% 30%,light-dark(#f8f1ec,#30272300),transparent 70%),radial-gradient(60% 40% at 90% 75%,light-dark(#f6eee8,#30272300),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:560px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 120px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .24 0 0 0 0 .2 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.16;mix-blend-mode:multiply}
+:root[data-theme=dark] body::after{opacity:.3;mix-blend-mode:normal}
+
+/* solfjäder-meny */
+nav{background:transparent!important;box-shadow:none!important;padding:0 max(10px,env(safe-area-inset-left,0px)) 0!important;gap:0!important;align-items:end;pointer-events:none;bottom:0}
+nav::before{content:"";position:absolute;inset:auto 0 0 0;height:calc(54px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);pointer-events:none}
+nav button{position:relative;pointer-events:auto;display:block!important;min-height:0!important;margin:0 -3px;padding:0!important;background:#fdfbf6;border-radius:3px 3px 0 0;box-shadow:0 -4px 14px rgba(60,30,35,.12);transform:translateY(34px) rotate(var(--r));transition:transform .35s cubic-bezier(.2,.9,.3,1.2);height:118px;color:#1d1916!important;text-align:left;overflow:hidden}
+nav button{background:linear-gradient(var(--sw) 0 62px,#fdfbf6 62px)!important}
+nav button span{position:absolute;left:0;right:0;top:66px;display:block;padding:0 7px;font-size:11.5px;font-weight:800;line-height:1.1}
+nav button svg{position:absolute;left:7px;top:8px;width:22px!important;height:22px!important;padding:0!important;background:none!important;stroke:#fdfbf6!important;color:#fdfbf6!important}
+nav button[aria-selected=true]{transform:translateY(0) rotate(0deg);z-index:2}
+nav button:nth-child(1){--sw:#d9a3a9;--r:-3deg}nav button:nth-child(2){--sw:#e8c7c0;--r:-1.5deg}nav button:nth-child(3){--sw:#a8747b;--r:0deg}nav button:nth-child(4){--sw:#c4949a;--r:1.5deg}nav button:nth-child(5){--sw:#4e3f38;--r:3deg}
+nav button:nth-child(2) svg{stroke:#6b4a4e!important}
+.wrap{padding-bottom:150px!important}
+.card{border:0!important;border-radius:6px!important;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 40px -22px rgba(78,50,50,.35)!important}
+.chip{border-radius:3px!important}
+.chip[aria-pressed=true]{box-shadow:inset 0 -4px 0 rgba(255,255,255,.18)}
+.btn{border-radius:4px!important}
+.b1{letter-spacing:.2px}
+.spacer{height:20px}
+/* palett */
+.pal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.pal div{aspect-ratio:.78;background:#fdfbf6;padding:3px 3px 0;border-radius:2px;box-shadow:0 3px 8px rgba(60,30,35,.12);display:grid;grid-template-rows:1fr auto}
+.pal div i{display:block;border-radius:1px}
+.pal div b{font-size:10px;font-weight:800;color:#1d1916;padding:2px 1px 3px;line-height:1}
+.pal div.empty{background:transparent;box-shadow:none;border:1.5px dashed var(--line)}
+.pal div.empty b{color:var(--soft)}
+.pal .wd{aspect-ratio:auto;background:none;box-shadow:none;text-align:center;font-size:11px;font-weight:800;color:var(--soft);padding:0}
+
+
+.lk{display:none;text-align:center;padding:4px 20px 0;max-width:520px}
+header[data-learn="1"] .bignum{display:none}
+header[data-learn="1"] .lk{display:block}
+.lkd{display:block;font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(58px,17vw,78px);line-height:1;color:#fbf6ea;text-shadow:0 1px 0 #efe3cc,0 2px 0 #e2cfb2,0 3px 0 #d6bf9f,0 4px 0 #cdb393,0 10px 14px rgba(90,40,48,.35)}
+.lkh{font-family:"Instrument Serif",serif!important;font-style:italic;font-weight:400!important;font-size:30px!important;margin:6px 0 14px!important;color:var(--dayInk)}
+.lkrow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;max-width:340px;margin:0 auto}
+.lkrow div{aspect-ratio:.72;background:#fdfbf6;padding:3px 3px 0;border-radius:2px;box-shadow:0 4px 10px rgba(70,30,38,.2);display:grid;grid-template-rows:1fr auto}
+.lkrow div i{display:block;border-radius:1px}
+.lkrow div b{font-size:10px;font-weight:800;color:#1d1916;padding:2px 0 3px;line-height:1}
+.lkrow .todo{background:transparent;box-shadow:none;border:1.5px dashed rgba(255,255,255,.75)}
+.lkrow .todo b{color:var(--dayInk);opacity:.8}
+.lkrow .now{outline:2px solid #fdfbf6;outline-offset:3px;animation:lkp 1.8s ease-in-out infinite}
+@keyframes lkp{50%{transform:translateY(-4px)}}
+.lks{font-size:14px;font-weight:700;margin:14px auto 0;max-width:330px;color:var(--dayInk);opacity:.9}
+
+.hr{display:flex;align-items:center;gap:6px}
+.gear{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px;color:inherit}
+.gear svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.introcard{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:6px;margin:16px 0 14px;padding:8px;box-shadow:0 14px 30px -20px rgba(78,50,50,.4)}
+.introcard[hidden]{display:none}
+.ic-open{flex:1;display:flex;align-items:center;gap:12px;text-align:left;min-height:56px}
+.ic-open img{width:40px;height:56px;object-fit:cover;border-radius:3px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.ic-open b{display:block;font-weight:800}
+.ic-open em{font-style:normal;color:var(--soft);font-size:14px;font-weight:700}
+.ic-x{width:44px;height:44px;display:grid;place-items:center;color:var(--soft)}
+.ic-x svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.settings{position:fixed;inset:0;z-index:24;background:var(--bg);overflow:auto;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-left,0px)) 40px}
+.settings[hidden]{display:none}
+.settings>*{max-width:560px;margin-left:auto;margin-right:auto}
+.sbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.sbar h2{font-size:40px!important;margin:0!important}
+.sbar .btn{min-height:46px}
+#introvid{width:100%;aspect-ratio:9/16;max-height:70vh;background:#e9d6d2;border-radius:6px;display:block;object-fit:contain}
+.vnote{font-size:13px;color:var(--soft);margin:8px 0 0}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:14px;font-weight:800;min-height:44px}
+.srow input{width:26px;height:26px;accent-color:#94676b}
+.dbtns{display:grid;gap:8px}
+.filebtn{display:grid;place-items:center;cursor:pointer}
+.filebtn input{position:absolute;width:1px;height:1px;opacity:0}
+.dz.sure{background:#94676b;color:#fdf8f2}
+#privlink{color:var(--ink);font-weight:800}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;margin:0 calc(50% - 50vw) 0;padding:max(18px,env(safe-area-inset-top,0px)) 0 0;background:radial-gradient(40% 50% at 12% 30%,rgba(255,255,255,.34),transparent 70%),radial-gradient(34% 44% at 86% 22%,rgba(255,255,255,.28),transparent 70%),radial-gradient(50% 60% at 60% 100%,rgba(255,255,255,.2),transparent 70%),var(--day);transition:background-color .8s;color:var(--dayInk)}
+.hin{max-width:600px;margin:0 auto;padding:0 20px}
+.htop{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.mark{font-size:30px;color:#fbf6ea!important;text-shadow:0 1px 0 #efe3cc,0 2px 0 #e2cfb2,0 3px 0 #d6bf9f,0 5px 6px rgba(110,50,60,.45)}
+#today-date{font-weight:800;font-size:14px;opacity:.85}
+.hero{display:grid;place-items:center;padding:6px 0 0}
+.bignum{font-family:Fredoka,Nunito,sans-serif;font-weight:700;font-size:clamp(150px,46vw,210px);line-height:.9;color:#fbf6ea;letter-spacing:-2px;
+text-shadow:0 1px 0 #f0e4cd,0 2px 0 #e8d8bd,0 3px 0 #dfcbad,0 4px 0 #d6be9d,0 5px 0 #cdb18e,0 6px 0 #c4a580,0 12px 10px rgba(70,30,38,.3),0 26px 40px rgba(70,30,38,.35)}
+.strip{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;background:#fdfbf6;color:#1d1916;margin:18px 0 0;padding:14px 20px 16px;max-width:600px;margin-inline:auto;box-shadow:0 -1px 0 rgba(0,0,0,.04)}
+.strip{align-items:center!important}
+.sc{text-align:right;line-height:1}
+.sc b{font-weight:800;font-size:22px}
+.sc span{font-weight:700;font-size:13px;margin-left:4px;color:#6b5c55}
+.sc em{display:block;font-style:normal;font-size:12px;font-weight:800;color:#6b5c55;margin-top:3px;white-space:nowrap}
+.strip small{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-size:32px;line-height:1}
+.strip em{font-style:normal;font-size:12px;font-weight:800;text-align:right;color:#6b5c55;max-width:46%}
+.tabhead{padding:14px 20px 30px!important}
+.tabhead h1{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;font-size:clamp(46px,13vw,64px);line-height:1;margin:0;color:var(--dayInk)}
+.tabhead p{margin:8px 0 0;font-weight:700;opacity:.85}
+.tabhead .chipday{display:inline-block;margin-top:12px;background:#fdfbf6;color:#1d1916;font-weight:800;font-size:14px;padding:6px 12px;border-radius:3px}
+header[data-mode=tab] .hero,header[data-mode=tab] .strip{display:none}
+header[data-mode=today] .tabhead{display:none}
+h2{font-family:"Instrument Serif",serif!important;font-style:italic;font-weight:400!important;font-size:30px!important;line-height:1.05;margin:0 0 6px!important}
+</style>
+<div class="wrap">
+<header id="hero" data-mode="today">
+  <div class="hin"><div class="htop"><span class="mark puff" data-i="app">June</span><span class="hr"><span id="today-date"></span><button class="gear" id="gear" data-ia="settingsA" aria-label="Inställningar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"/></svg></button></span></div></div>
+  <div class="hero"><div class="bignum" id="pv" aria-live="polite">50</div><div class="lk" id="lk"><b class="lkd" id="lkd"></b><h2 class="lkh" data-i="learnH">June lär känna dig</h2><div class="lkrow" id="lkrow"></div><p class="lks" data-i="learnS"></p></div></div>
+  <div class="strip"><small id="pcode"></small><div class="sc"><b id="pv2">50</b><span data-i="of100">av 100</span><em data-i="scoreL">Dagsform</em></div></div>
+  <div class="hin tabhead"><h1 id="tabTitle"></h1><p id="tabSub"></p><span class="chipday" id="chipday"></span></div>
+</header>
+
+<style>
+nav{--x:0;position:fixed;left:0;right:0;bottom:0;z-index:10;max-width:600px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;background:var(--card);border-radius:28px 28px 0 0;padding:8px max(8px,env(safe-area-inset-left,0px)) max(10px,env(safe-area-inset-bottom,0px));box-shadow:0 -8px 30px light-dark(rgba(120,70,60,.14),rgba(0,0,0,.4))}
+nav button{min-height:58px;display:grid;justify-items:center;align-content:center;gap:3px;font-size:12.5px;font-weight:800;color:var(--soft)}
+nav svg{width:44px;height:28px;padding:2px 10px;border-radius:999px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:background .25s}
+nav button[aria-selected=true]{color:var(--ink)}
+nav button[aria-selected=true] svg{background:var(--sel);color:var(--selink)}
+.spacer{height:14px}
+section[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:var(--sh);margin-bottom:16px}
+h2{font-family:Fredoka,sans-serif;font-weight:600;font-size:22px;margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 14px;font-size:15px}
+</style>
+<nav role="tablist" data-ia="tabsA" aria-label="Flikar">
+  <button id="t-log" role="tab" aria-selected="true" data-v="log"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4l2.5 2"/></svg><span data-i="tLog">Logg</span></button>
+  <button id="t-diary" role="tab" aria-selected="false" data-v="diary"><svg viewBox="0 0 24 24"><path d="M6 3.5h9a4 4 0 0 1 4 4v13H10a4 4 0 0 1-4-4z"/><path d="M10 9h5M10 13h5"/></svg><span data-i="tDiary">Dagbok</span></button>
+  <button id="t-pass" role="tab" aria-selected="false" data-v="pass"><svg viewBox="0 0 24 24"><path d="M6 12h12M7.5 7.5v9M16.5 7.5v9M4 10v4M20 10v4"/></svg><span data-i="tTrain">Träning</span></button>
+  <button id="t-calm" role="tab" aria-selected="false" data-v="calm"><svg viewBox="0 0 24 24"><path d="M3 9.5c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0"/></svg><span data-i="tCalm">Lugn</span></button>
+  <button id="t-stat" role="tab" aria-selected="false" data-v="stat"><svg viewBox="0 0 24 24"><path d="M5 19V11M11 19V6M17 19v-5M3 19.5h18"/></svg><span data-i="tStat">Statistik</span></button>
+</nav>
+<div class="spacer"></div>
+
+<style>
+.dial{display:grid;place-items:center;padding:10px 0 8px}
+.sw{width:min(220px,62vw);background:#fbfaf4;padding:10px 10px 12px;border-radius:3px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 16px 34px rgba(60,40,30,.22);transform:rotate(-1.5deg)}
+.lab{padding:10px 2px 0;color:#1d1916;line-height:1.2}
+.lab strong{display:block;font-weight:800;font-size:17px;letter-spacing:.2px}
+.lab small{display:block;font-weight:800;font-size:12px;margin-top:2px}
+.lab span{font-weight:700;font-size:12px}
+.factors{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:6px 0 4px;min-height:30px}
+.factors span{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--bg2)}
+.factors .up{background:var(--blush)}
+.painrow{display:flex;align-items:baseline;gap:8px;margin-top:14px}
+.painrow span{font-weight:800}
+.painrow b{font-family:Fredoka,sans-serif;font-size:28px;font-weight:600;line-height:1}
+.painrow em{font-style:normal;color:var(--soft);font-weight:700}
+.blob{aspect-ratio:1.1;border-radius:2px;display:grid;place-items:center;transition:background .5s}
+.blob b{font-family:Fredoka,sans-serif;font-size:88px;font-weight:700;color:#f6f2e6;text-shadow:0 1px 0 #e4dccb,0 2px 0 #d8cfbb,0 4px 2px rgba(0,0,0,.12),0 10px 20px rgba(0,0,0,.18);line-height:1}
+input[type=range]{width:100%;height:44px;-webkit-appearance:none;appearance:none;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:linear-gradient(90deg,#dcbcb3,#d2a3a7,#bd8990,#94676b,#4e3f38)}
+input[type=range]::-moz-range-track{height:12px;border-radius:9px;background:linear-gradient(90deg,#dcbcb3,#d2a3a7,#bd8990,#94676b,#4e3f38)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;border-radius:50%;background:#fffaf2;margin-top:-10px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:#fffaf2;border:0;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.ends{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;font-weight:700}
+.q{margin-top:20px}
+.q h3{font-size:16px;margin:0 0 8px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;background:var(--bg2);font-weight:700;color:var(--ink);border:2px solid transparent}
+.chip[aria-pressed=true]{background:var(--sel);color:var(--selink)}
+.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.scale .chip{padding:0}
+textarea{width:100%;min-height:84px;border-radius:18px;border:2px solid var(--line);background:var(--bg2);padding:12px 14px;font-size:16px;resize:vertical}
+.acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:22px}
+.btn{min-height:54px;border-radius:999px;font-weight:800;font-size:16px;padding:0 18px}
+.b1{background:var(--choc);color:var(--cream);box-shadow:0 8px 18px rgba(74,56,44,.3)}
+.b2{background:var(--bg2);color:var(--ink)}
+.bo{background:var(--olive);color:#fffaf0}
+.plan{margin:24px -8px 0;padding:18px 14px 20px;border-radius:24px;background:var(--blush)}
+.ph{font-family:Fredoka,sans-serif;font-weight:600;font-size:20px;margin:0 0 -6px}
+.plan .q{margin-top:16px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.seg4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.seg .chip{padding:0 6px;background:var(--card);font-size:15px}
+.seg .chip[aria-pressed=true]{background:var(--sel);color:var(--selink)}
+.more{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}
+.more summary{min-height:44px;display:flex;align-items:center;font-weight:800;color:var(--soft);cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";margin-left:auto;font-size:22px;font-weight:600}
+.more[open] summary::after{content:"−"}
+.acts-main{grid-template-columns:minmax(0,1fr);gap:8px}
+.acts-main .b2{background:none;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.why{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.why span{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--blush)}
+.learn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;background:var(--blush);border-radius:18px;padding:12px 14px;margin:0 0 12px;font-weight:600;font-size:15px}
+.learn i{width:22px;height:26px;background:#fbfaf4;border:3px solid #fbfaf4;border-bottom-width:8px;box-shadow:0 2px 6px rgba(0,0,0,.15);transform:rotate(-4deg);margin-top:2px}
+.learn i::before{content:"";display:block;height:100%;background:#b0838a}
+.mdays{display:flex;align-items:baseline;gap:10px;margin:0 0 6px}
+.mdays b{font-family:Fredoka,sans-serif;font-size:40px;font-weight:600;line-height:1}
+.mdays span{color:var(--soft);font-weight:700}
+.saved{margin:12px 0 0;text-align:center;color:var(--olive);font-weight:800;min-height:1.5em}
+.note{font-size:13px;color:var(--soft);text-align:center;margin:8px 4px 0}
+</style>
+<div class="introcard" id="introcard" hidden><button class="ic-open" id="ic-open"><img src="poster.jpg" alt=""><span><b data-i="introCard">Se hur June fungerar</b><em data-i="introLen">1 min</em></span></button><button class="ic-x" id="ic-x" data-ia="hideA" aria-label="Dölj"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<section id="v-log">
+  <div class="card">
+    <h2 data-i="logH">Dagens värk</h2>
+    <p class="sub" id="hello"></p>
+    <div class="factors" id="factors"></div>
+    <div class="painrow"><span data-i="painL">Värk</span><b id="pnum">3</b><em id="pw">Lätt</em></div>
+    <input id="pain" type="range" min="0" max="10" step="1" value="3" data-ia="painA" aria-label="Värk från 0 till 10">
+    <div class="ends"><span data-i="e0">0 · ingen</span><span data-i="e10">10 · värsta</span></div>
+
+    <div class="q"><h3 data-i="qWhere">Var sitter den?</h3><div class="chips" id="areas"></div></div>
+
+    <div class="plan">
+      <h3 class="ph" data-i="planH">Dagens pass</h3>
+      <div class="q"><h3 data-i="qTime">Hur mycket tid har du?</h3><div class="seg" id="ptime"></div></div>
+      <div class="q"><h3 data-i="qPlace">Var är du?</h3><div class="seg seg4" id="pplace"></div></div>
+      <div class="q"><h3 data-i="qNeed">Vad behöver kroppen?</h3><div class="seg" id="pneed"></div></div>
+    </div>
+
+    <details class="more" id="more"><summary data-i="moreDay">Mer om dagen</summary>
+      <div class="q"><h3 data-i="qFeel">Hur känns den?</h3><div class="chips" id="types"></div></div>
+      <div class="q"><h3 data-i="qSleep">Sömn i natt</h3><div class="scale" id="sleep"></div></div>
+      <div class="q"><h3 data-i="qEnergy">Energi</h3><div class="scale" id="energy"></div></div>
+      <div class="q"><h3 data-i="qNote">Anteckning</h3><textarea id="note" data-ip="noteP" placeholder="Något som påverkat dagen? Väder, stress, aktivitet…"></textarea></div>
+    </details>
+
+    <div class="acts acts-main">
+      <button class="btn b1" id="save-pass" data-i="savePass">Skapa dagens pass</button>
+      <button class="btn b2" id="save-only" data-i="saveOnly">Bara logga</button>
+    </div>
+    <p class="saved" id="saved" aria-live="polite"></p>
+  </div>
+</section>
+
+<style>
+.one{grid-template-columns:minmax(0,1fr)}
+input[type=search]{width:100%;min-height:48px;border-radius:999px;border:2px solid var(--line);background:var(--bg2);padding:0 18px;font-size:16px;margin-bottom:8px}
+.entry{padding:14px 0;border-bottom:1px solid var(--line)}
+.entry:last-child{border:0}
+.ehead{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ehead b{font-weight:800}
+.ehead span{color:var(--soft);font-size:14px}
+.entry p{margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--bg2);color:var(--soft)}
+.mood{background:#ecc9cb;color:#4e3f38}
+.del{min-height:44px;font-size:14px;font-weight:800;color:var(--soft);padding:0 4px}
+.del.sure{color:#b0584f}
+</style>
+<section id="v-diary" hidden>
+  <div class="card">
+    <h2 data-i="diaryH">Dagbok</h2>
+    <p class="sub" data-i="diarySub">Det som är svårt att säga högt får plats här. Ingen annan läser det.</p>
+    <div class="q" style="margin-top:4px"><h3 data-i="qMood">Hur mår du inuti?</h3><div class="chips" id="moods"></div></div>
+    <div class="q"><h3 data-i="qWords">Dina ord</h3><textarea id="dtext" data-ip="wordsP" placeholder="Vad har varit tungt idag? Vad har hjälpt?"></textarea></div>
+    <div class="q"><h3 data-i="qAffect">Det här påverkade</h3><div class="chips" id="dtags"></div></div>
+    <div class="acts one"><button class="btn b1" id="dsave" data-i="dsave">Spara i dagboken</button></div>
+    <p class="saved" id="dmsg" aria-live="polite"></p>
+  </div>
+  <div class="card">
+    <h2 data-i="earlierH">Tidigare sidor</h2>
+    <input id="dsearch" type="search" data-ip="searchP" placeholder="Sök i dagboken" aria-label="Sök i dagboken">
+    <div id="dlist"></div>
+  </div>
+</section>
+
+<style>
+.level{display:flex;gap:14px;align-items:center;padding:16px;border-radius:22px;margin-bottom:14px;color:#fffaf0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .24 0 0 0 0 .2 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")!important;background-blend-mode:multiply}
+.level b{font-family:Fredoka,sans-serif;font-size:22px;font-weight:600;display:block;line-height:1.15}
+.level small{font-size:14px;opacity:.95}
+.pebble{flex:none;width:52px;height:60px;border-radius:2px;background:#fbfaf4;border:6px solid #fbfaf4;border-bottom-width:16px;box-shadow:0 6px 14px rgba(0,0,0,.18);background-clip:padding-box;transform:rotate(-3deg)}
+.ex{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ex:last-child{border:0}
+.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);font-weight:800;font-size:14px}
+.ex b{display:block;font-weight:800}
+.ex span{color:var(--soft);font-size:14px}
+.dose{font-weight:800;font-size:14px;color:var(--olive);text-align:right}
+.empty{text-align:center;padding:30px 10px;color:var(--soft)}
+.empty .puff{font-size:34px;margin-bottom:8px}
+.safe{background:var(--blush);border-radius:18px;padding:12px 14px;font-size:14px;color:var(--soft);margin-top:14px}
+</style>
+<section id="v-pass" hidden>
+  <div class="card" id="pass-card"></div>
+  <div class="card">
+    <h2 data-i="libH">Övningsbank</h2>
+    <p class="sub" data-i="libSub">Alla övningar, sorterade på var de gör gott. Prova en i taget när du vill.</p>
+    <div class="chips" id="lfilter" style="margin-bottom:8px"></div>
+    <div id="lib"></div>
+  </div>
+  <div class="card"><h2 data-i="doneH">Gjorda pass</h2><div class="mdays"><b id="mdays">0</b><span id="mdaysL"></span></div><div id="done-list"></div></div>
+</section>
+<style>
+.try{min-height:44px;padding:0 14px;border-radius:999px;background:var(--bg2);font-weight:800;font-size:14px}
+.soft{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--blush);color:var(--ink);margin-left:6px;vertical-align:2px}
+.breath{position:relative;display:grid;place-items:center;height:min(300px,72vw);margin:6px 0;border-radius:24px;overflow:hidden;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0025 .03' numOctaves='4' seed='5'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.5 0 0 0 -.62'/%3E%3C/filter%3E%3Crect x='-300' y='-300' width='1200' height='1200' filter='url(%23p)' transform='rotate(-32 300 300)'/%3E%3C/svg%3E") center/cover,linear-gradient(150deg,#e9c6c8,#d9a9ad 65%,#cd9ba0)}
+.bb{width:min(170px,42vw);aspect-ratio:1;border-radius:46% 54% 50% 50%/52% 46% 54% 48%;background:radial-gradient(circle at 35% 28%,#fffdf6,transparent 50%),radial-gradient(circle at 62% 70%,#e2dccb,transparent 55%),#f1ede1;box-shadow:inset -12px -16px 28px rgba(120,100,80,.18),inset 10px 12px 22px rgba(255,255,255,.8),0 20px 40px rgba(120,60,65,.28);transform:scale(.8);transition:transform 1s ease-in-out}
+.breath b{position:absolute;font-family:Fredoka,sans-serif;font-size:24px;font-weight:600;color:#2f3440}
+.tip{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tip:last-child{border:0}
+.tip i{width:14px;height:14px;margin-top:6px;border-radius:50%;background:var(--olive)}
+.tip b{display:block;font-weight:800}
+.tip span{color:var(--soft);font-size:15px}
+</style>
+<section id="v-calm" hidden>
+  <div class="card">
+    <h2 data-i="calmH">Andas med kudden</h2>
+    <p class="sub" data-i="calmSub">Andas in medan den växer, ut medan den sjunker. En längre utandning hjälper kroppen att varva ner.</p>
+    <div class="breath"><div class="bb" id="bb"></div><b id="bt">Redo</b></div>
+    <div class="range" id="blen">
+      <button class="chip" aria-pressed="true" data-m="1">1 min</button>
+      <button class="chip" aria-pressed="false" data-m="3">3 min</button>
+      <button class="chip" aria-pressed="false" data-m="5">5 min</button>
+    </div>
+    <div class="acts one" style="margin-top:4px"><button class="btn b1" id="bgo" data-i="bStart">Börja andas</button></div>
+    <p class="saved" id="bleft"></p>
+  </div>
+  <div class="card">
+    <h2 data-i="tipsH">När det gör som mest ont</h2>
+    <p class="sub" data-i="tipsSub">Små saker att pröva medan det värsta lägger sig.</p>
+    <div id="tips"></div>
+  </div>
+</section>
+
+<style>
+.player{position:fixed;inset:0;z-index:20;background:var(--bg);display:grid;grid-template-rows:auto 1fr auto;padding:max(18px,env(safe-area-inset-top,0px)) 20px max(20px,env(safe-area-inset-bottom,0px))}
+.player[hidden]{display:none}
+.ptop{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--soft)}
+.ptop button{min-height:44px;padding:0 14px;border-radius:999px;background:var(--card)}
+.pmid{display:grid;place-items:center;text-align:center;align-content:center;gap:14px;max-width:520px;margin:0 auto;width:100%}
+.pmid h2{font-size:30px}
+.pmid p{margin:0;color:var(--soft);font-size:17px}
+.ring{width:190px;height:190px;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:Fredoka,sans-serif;font-size:44px;font-weight:600}
+.pbot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px;max-width:520px;margin:0 auto;width:100%}
+.dots{display:flex;gap:6px;justify-content:center}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--choc)}
+</style>
+<style>
+.wide{width:100%}
+.report{position:fixed;inset:0;z-index:25;background:#e9e2dc;overflow:auto;color-scheme:light;padding:max(14px,env(safe-area-inset-top,0px)) 12px 30px}
+.report[hidden]{display:none}
+.rbar{max-width:720px;margin:0 auto 10px;display:flex;gap:8px;align-items:center}
+.rbar .btn{min-height:46px;font-size:15px}
+.rbar .sp{flex:1}
+.rbar .b2{background:#fbf8f4;color:#3d302b}
+.paper{max-width:720px;margin:0 auto;background:#fff;color:#1f1a17;border-radius:6px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.12);font-size:14px;line-height:1.5}
+.paper h1{font-family:Fredoka,sans-serif;font-size:28px;font-weight:600;margin:0}
+.paper h4{font-size:12px;font-weight:800;margin:20px 0 6px;color:#6b5c55}
+.paper .meta{color:#6b5c55;margin:4px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.kpis div{border:1px solid #e4dcd6;border-radius:8px;padding:10px 8px}
+.kpis b{display:block;font-size:22px;font-weight:800;line-height:1.1}
+.kpis span{font-size:12px;color:#6b5c55}
+@media(max-width:480px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#rchart{width:100%;height:170px;display:block}
+.rrow{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5em;gap:8px;align-items:center;margin:4px 0}
+.rrow i{height:10px;border-radius:5px;background:#b0838a;display:block}
+.rrow em{font-style:normal;text-align:right;color:#6b5c55}
+.rnote{border-top:1px solid #eee6e0;padding:8px 0}
+.rnote b{display:block;font-size:12px;color:#6b5c55}
+.disc{margin-top:20px;font-size:12px;color:#6b5c55;border-top:1px solid #eee6e0;padding-top:10px}
+.rtog{display:flex;align-items:center;gap:8px;max-width:720px;margin:0 auto 10px;font-weight:700;color:#3d302b}
+.rtog input{width:22px;height:22px}
+.rmsg{max-width:720px;margin:0 auto 8px;color:#3d302b;font-weight:700;min-height:1.2em}
+</style>
+<div class="settings" id="settings" hidden role="dialog" aria-label="Inställningar">
+  <div class="sbar"><h2 data-i="setH">Inställningar</h2><button class="btn b2" id="set-close" data-i="close">Stäng</button></div>
+  <div class="card"><h2 data-i="setVideo">Så fungerar June</h2><p class="sub" data-i="setVideoS">En minut om dagsformen, passen och rapporten.</p>
+    <video id="introvid" src="intro.mp4" poster="poster.jpg" controls playsinline preload="none"></video><p class="vnote" id="vnote"></p></div>
+  <div class="card"><label class="srow"><span data-i="setIntroT">Visa introkortet på startsidan</span><input type="checkbox" id="set-intro"></label></div>
+  <div class="card"><h2 data-i="setLangH">Språk</h2><p class="sub" data-i="setLangS"></p></div>
+  <div class="card"><h2 data-i="dataH">Din data</h2><p class="sub" data-i="dataS">Allt du loggar sparas bara på den här telefonen. Inget konto, ingen server.</p>
+    <div class="dbtns"><button class="btn b2" id="d-exp" data-i="dExp">Spara en kopia</button><label class="btn b2 filebtn"><span data-i="dImp">Läs in en kopia</span><input type="file" id="d-imp" accept="application/json,.json"></label><button class="btn b2 dz" id="d-del" data-i="dDel">Radera all data</button></div>
+    <p class="saved" id="d-msg" aria-live="polite"></p></div>
+  <div class="card"><h2 data-i="setAboutH">Om June</h2><p class="sub" data-i="foot"></p><p class="sub"><a href="privacy.html" id="privlink" data-i="privL">Integritetspolicy</a></p></div>
+</div>
+
+<div class="report" id="report" hidden role="dialog" aria-label="Rapport">
+  <div class="rbar"><button class="btn b2" id="rep-close" data-i="close">Stäng</button><span class="sp"></span><button class="btn b1" id="rep-pdf" data-i="repPdf" hidden>Ladda ner PDF</button></div>
+  <label class="rtog"><input type="checkbox" id="rep-notes" checked><span data-i="repNotes">Ta med mina anteckningar</span></label>
+  <p class="rmsg" id="rep-msg" aria-live="polite"></p>
+  <div class="paper" id="paper"></div>
+</div>
+
+<div class="player" id="player" hidden role="dialog" aria-label="Träningspass">
+  <div class="ptop"><span id="pstep"></span><button id="pclose" data-i="quit">Avsluta</button></div>
+  <div class="pmid" id="pmid"></div>
+  <div class="pbot" id="pbot"></div>
+</div>
+
+<style>
+.range{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:16px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 16px}
+.big div{background:var(--bg2);border-radius:20px;padding:14px 10px;text-align:center}
+.big b{display:block;font-family:Fredoka,sans-serif;font-size:30px;font-weight:600;line-height:1.1}
+.big span{font-size:13px;color:var(--soft);font-weight:700}
+#chart{width:100%;height:190px;display:block}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;gap:10px;align-items:center;margin:8px 0;font-weight:700;font-size:15px}
+.bar i{display:block;height:14px;border-radius:9px;background:var(--olive)}
+.bar em{font-style:normal;color:var(--soft);text-align:right}
+.insight{background:var(--blush);border-radius:18px;padding:14px;margin-top:10px;font-weight:600}
+.hist{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.hist:last-child{border:0}
+.hdot{width:42px;height:42px;border-radius:46% 54% 50% 50%/52% 46% 54% 48%;display:grid;place-items:center;color:#fffaf0;font-weight:800;font-family:Fredoka,sans-serif;font-size:18px}
+.hist b{font-weight:800}
+.hist span{display:block;color:var(--soft);font-size:14px}
+</style>
+<section id="v-stat" hidden>
+  <div class="card"><h2 data-i="palH">Din månad i färger</h2><p class="sub" data-i="palSub">Varje ruta är en dag. Ju djupare färg, desto mer hade kroppen att ge.</p><div class="pal" id="pal"></div></div>
+  <div class="card">
+    <h2 data-i="statH">Din värk över tid</h2>
+    <p class="sub" id="stat-sub">Logga några dagar så växer bilden fram.</p>
+    <div class="range" id="rng">
+      <button class="chip" aria-pressed="false" data-d="7" data-i="d7">7 dagar</button>
+      <button class="chip" aria-pressed="true" data-d="30" data-i="d30">30 dagar</button>
+      <button class="chip" aria-pressed="false" data-d="90" data-i="d90">90 dagar</button>
+    </div>
+    <div class="big" id="big"></div>
+    <svg id="chart" role="img" data-ia="chartA" aria-label="Värk per dag"></svg>
+  </div>
+  <div class="card repcard"><h2 data-i="repH">Rapport till vården</h2><p class="sub" data-i="repSub">Ta med en tydlig sammanställning av din värk till läkaren eller fysioterapeuten.</p><button class="btn b1 wide" id="rep-open" data-i="repOpen">Skapa rapport</button></div>
+  <div class="card"><h2 data-i="areasH">Var det gör ont</h2><div id="bars"></div><div id="insights"></div></div>
+  <div class="card"><h2 data-i="recentH">Senaste dagarna</h2><div id="hist"></div></div>
+</section>
+
+<p class="note" data-i="foot">June är ett stöd i vardagen, inte en vårdkontakt. Vid ny, förändrad eller kraftigt ökad värk, kontakta 1177 eller din vårdcentral.</p>
+</div>
+
+<script>
+{
+/* ================= Språk ================= */
+const SUP=["sv","en","es"];
+const LANG=(()=>{try{for(const l of (navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"])){const c=String(l).slice(0,2).toLowerCase();if(SUP.includes(c))return c}}catch(e){}return "en"})();
+const LOC={sv:"sv-SE",en:"en-GB",es:"es-ES"}[LANG];
+document.documentElement.lang=LANG;
+
+const S={
+sv:{app:"June",dataH:"Din data",dataS:"Allt du loggar sparas bara på den här telefonen. Inget konto, ingen server.",dExp:"Spara en kopia",dImp:"Läs in en kopia",dDel:"Radera all data",dDelSure:"Säker? Tryck igen för att radera allt",dExpOk:"Kopian är sparad.",dImpOk:"Klart. {n} dagar lästes in.",dImpBad:"Filen kunde inte läsas. Välj en kopia som June har sparat.",privL:"Integritetspolicy",setH:"Inställningar",settingsA:"Inställningar",setVideo:"Så fungerar June",setVideoS:"En minut om dagsformen, passen och rapporten.",introCard:"Se hur June fungerar",introLen:"Film, 1 min",hideA:"Dölj",setIntroT:"Visa introkortet på startsidan",setLangH:"Språk",setLangS:"June följer telefonens språk: svenska, engelska eller spanska. Andra språk visas på engelska.",setAboutH:"Om June",videoNote:"Filmen är på engelska.",learnH:"June lär känna dig",learnS:"Efter sju dagar blir din dagsform helt personlig, byggd på hur just din kropp brukar ha det.",learnDay:"Dag {n} av 7",prelim:"preliminär",palH:"Din månad i färger",palSub:"Varje ruta är en dag. Ljusare färg betyder en lättare dag.",ttDiary:"Dagbok",ttPass:"Rörelse",ttCalm:"Andas",ttStat:"Ditt mönster",tsDiary:"Bara för dig.",tsPass:"Byggt för just idag.",tsCalm:"Ett lugn du kan bära med dig.",tsStat:"Det kroppen berättar över tid.",dayLevel:"nivå {n} av 10",sinceY:"{d} sedan igår",vsY:"Jämfört med igår: {d} poäng",volUp:"{p} % mer volym",volDown:"{p} % lugnare",hardUp:"fler styrkeövningar",hardDown:"färre styrkeövningar",sameY:"samma upplägg som igår",scoreL:"Dagsform",of100:"av 100",painL:"Värk",learnN:"June lär känna dig, {n} av 7 dagar",personal:"Personlig för dig",fPainLow:"lägre värk än vanligt",fPainHigh:"mer värk än vanligt",fSleepP:"god sömn",fSleepM:"tunn sömn",fEnP:"bra energi",fEnM:"låg energi",fRec:"återhämtning efter gårdagens pass",fUp:"bättre dagar på sistone",fDown:"tyngre dagar på sistone",avgScore:"snitt dagsform",
+repH:"Rapport till vården",repSub:"Ta med en tydlig sammanställning av din värk till läkaren eller fysioterapeuten.",repOpen:"Skapa rapport",close:"Stäng",repPdf:"Ladda ner PDF",repNotes:"Ta med mina anteckningar",
+rTitle:"Smärtrapport",rPeriod:"{a} till {b}",kDays:"dagar loggade av {n}",kAvg:"snittvärk, 0 till 10",kRange:"lägsta och högsta",kHigh:"dagar med värk 7 eller mer",rChart:"Värk per dag",rAreas:"Var värken sitter",rTypes:"Hur värken känns",rSleepH:"Sömn och värk",rTrain:"Rörelse och träning",rTrainTxt:"{a} träningspass genomförda. Efteråt: {b} bättre, {c} oförändrat, {d} sämre.",rNotesH:"Egna anteckningar",rOfDays:"{n} dgr",
+disc:"Sammanställt av June utifrån patientens egna dagliga registreringar. Rapporten är ingen medicinsk bedömning.",rNoData:"Det finns inga loggar i perioden ännu.",pdfSaved:"PDF:en är sparad.",pdfFail:"Det gick inte att spara filen just nu. Du kan visa rapporten direkt på skärmen.",planH:"Dagens pass",qTime:"Hur mycket tid har du?",qPlace:"Var är du?",qNeed:"Vad behöver kroppen?",moreDay:"Mer om dagen",pl_b:"Säng",pl_c:"Stol",pl_f:"Golv",pl_s:"Stående",nd_c:"Lugna",nd_m:"Mjuka upp",nd_s:"Stärka",spare:"Skonar {a}",tired:"Anpassat efter låg energi",softened:"Mjukare idag, värken är hög",learn:"June har märkt att {x} brukar hjälpa dig. Den finns med idag.",learn0:"Berätta efter passet hur det kändes, så lär sig June vad som hjälper just dig.",mdaysL:"rörelsedagar i {m}",tabsA:"Flikar",tLog:"Idag",tDiary:"Dagbok",tTrain:"Träning",tCalm:"Lugn",tStat:"Statistik",
+helloM:"God morgon",helloD:"Hej",helloE:"God kväll",helloQ:"Hur har kroppen det idag?",
+logH:"Dagens värk",painA:"Värk från 0 till 10",e0:"0 · ingen",e10:"10 · värsta",qWhere:"Var sitter den?",qFeel:"Hur känns den?",qSleep:"Sömn i natt",qEnergy:"Energi",qNote:"Anteckning",
+noteP:"Något som påverkat dagen? Väder, stress, aktivitet…",saveOnly:"Bara logga",savePass:"Skapa dagens pass",
+already:"Du har redan loggat idag. Ändra om dagen har vänt.",savedPass:"Sparat. Passet nedan är byggt efter hur du har det idag.",savedOnly:"Sparat. Varje logg gör ditt mönster lite tydligare.",
+diaryH:"Dagbok",diarySub:"Det som är svårt att säga högt får plats här. Ingen annan läser det.",qMood:"Hur mår du inuti?",qWords:"Dina ord",wordsP:"Vad har varit tungt idag? Vad har hjälpt?",qAffect:"Det här påverkade",dsave:"Spara i dagboken",
+dNeed:"Skriv några ord eller välj en känsla först.",dSaved:"Sparat i dagboken.",earlierH:"Tidigare sidor",searchP:"Sök i dagboken",painN:"värk {n}",
+del:"Ta bort",delSure:"Säker? Tryck igen för att ta bort",noHit:"Inget hittat",noHitS:"Prova ett annat ord.",emptyD:"Tomma sidor",emptyDS:"Din första anteckning hamnar här.",
+noPass:"Inget pass än",noPassS:"Checka in under Idag och tryck på <b>Skapa dagens pass</b>, så byggs ett pass efter hur du har det just idag.",toLog:"Till dagens incheckning",
+approx:"ca {n} min",min:"{n} min",doneToday:"Klart för idag",feltX:" · kändes {x}",wellDone:". Fint jobbat.",reroll:"Annat pass",start:"Starta passet",again:"Gör igen",
+safe:"Rör dig i ett läge där det känns okej. Lite obehag kan vara normalt, men avbryt om värken blir skarp, strålar ut eller ökar under passet.",
+libH:"Övningsbank",libSub:"Alla övningar, sorterade på var de gör gott. Prova en i taget när du vill.",gentle:"skonsam",try:"Prova",doneH:"Gjorda pass",feltAfter:" · kändes {x} efteråt",doneEmpty:"Dina genomförda pass samlas här.",
+quit:"Avsluta",stepOf:"Övning {a} av {b}",back:"Tillbaka",skip:"Hoppa över",go:"Starta",pause:"Paus",resume:"Fortsätt",ownPace:"<b>{r}</b> i din egen takt",
+done:"Klart",fine:"Fint",fineS:"Hur kändes den? Om den var skön kan den bli en vana.",bravo:"Bra gjort",bravoS:"Hur känns kroppen nu jämfört med innan?",
+calmH:"Andas med kudden",calmSub:"Andas in medan den växer, ut medan den sjunker. En längre utandning hjälper kroppen att varva ner.",ready:"Redo",bStart:"Börja andas",cancel:"Avbryt",
+inh:"Andas in",exh:"Andas ut",bDone:"Fint gjort",bDoneS:"Känn efter hur kroppen har det nu.",minsLeft:"ca {n} minuter kvar",lastMin:"Sista minuten",
+tipsH:"När det gör som mest ont",tipsSub:"Små saker att pröva medan det värsta lägger sig.",
+statH:"Din värk över tid",chartA:"Värk per dag",statEmpty:"Efter några dagar börjar ditt mönster synas.",statN:"{a} av {b} dagar loggade",d7:"7 dagar",d30:"30 dagar",d90:"90 dagar",
+avg:"snittvärk",best:"bästa dag",passes:"pass gjorda",areasH:"Var det gör ont",areasEmpty:"Välj områden när du loggar så syns de här.",
+insSleep:"Efter nätter med dålig sömn ligger värken i snitt på {b}, mot {g} efter bra nätter.",insSleep0:"Sömnen verkar inte styra värken så mycket just nu.",
+insPass:"{a} av {b} pass har fått kroppen att kännas bättre efteråt.",insFlat:"Värken har legat ganska stabilt under perioden.",insDown:"Värken har gått ner jämfört med början av perioden.",insUp:"Värken har varit högre på sistone. Det betyder inte att du har gjort något fel.",
+recentH:"Senaste dagarna",passDone:"pass gjort",recentEmpty:"Här samlas dina dagar.",noLogs:"Inga loggar i perioden",
+foot:"June är ett stöd i vardagen, inte en vårdkontakt. Vid ny, förändrad eller kraftigt ökad värk, kontakta 1177 eller din vårdcentral.",
+reps:"{n} st",level:"Nivå {n}",side:"{n} per sida",leg:"{n} per ben",dir:"{n} per håll"},
+
+en:{app:"June",dataH:"Your data",dataS:"Everything you log is stored only on this phone. No account, no server.",dExp:"Save a copy",dImp:"Load a copy",dDel:"Delete all data",dDelSure:"Sure? Tap again to delete everything",dExpOk:"Your copy has been saved.",dImpOk:"Done. {n} days loaded.",dImpBad:"The file couldn't be read. Choose a copy saved by June.",privL:"Privacy policy",setH:"Settings",settingsA:"Settings",setVideo:"How June works",setVideoS:"One minute on your day score, workouts and report.",introCard:"See how June works",introLen:"Film, 1 min",hideA:"Hide",setIntroT:"Show the intro card on the home screen",setLangH:"Language",setLangS:"June follows your phone's language: Swedish, English or Spanish. Other languages show in English.",setAboutH:"About June",videoNote:"",learnH:"June is getting to know you",learnS:"After seven days your day score becomes fully personal, built on how your body usually feels.",learnDay:"Day {n} of 7",prelim:"provisional",palH:"Your month in colour",palSub:"Each swatch is a day. A lighter colour means an easier day.",ttDiary:"Journal",ttPass:"Movement",ttCalm:"Breathe",ttStat:"Your pattern",tsDiary:"Just for you.",tsPass:"Built for today.",tsCalm:"A calm you can carry with you.",tsStat:"What your body tells you over time.",dayLevel:"level {n} of 10",sinceY:"{d} since yesterday",vsY:"Compared with yesterday: {d} points",volUp:"{p}% more volume",volDown:"{p}% lighter",hardUp:"more strength exercises",hardDown:"fewer strength exercises",sameY:"same setup as yesterday",scoreL:"Day score",of100:"of 100",painL:"Pain",learnN:"June is getting to know you, {n} of 7 days",personal:"Personal to you",fPainLow:"less pain than usual",fPainHigh:"more pain than usual",fSleepP:"good sleep",fSleepM:"light sleep",fEnP:"good energy",fEnM:"low energy",fRec:"recovering from yesterday's workout",fUp:"better days lately",fDown:"harder days lately",avgScore:"average day score",
+repH:"Report for your care team",repSub:"Bring a clear summary of your pain to your doctor or physiotherapist.",repOpen:"Create report",close:"Close",repPdf:"Download PDF",repNotes:"Include my notes",
+rTitle:"Pain report",rPeriod:"{a} to {b}",kDays:"days logged of {n}",kAvg:"average pain, 0 to 10",kRange:"lowest and highest",kHigh:"days with pain 7 or more",rChart:"Pain per day",rAreas:"Where the pain is",rTypes:"What the pain feels like",rSleepH:"Sleep and pain",rTrain:"Movement and exercise",rTrainTxt:"{a} workouts completed. Afterwards: {b} better, {c} unchanged, {d} worse.",rNotesH:"Own notes",rOfDays:"{n} days",
+disc:"Compiled by June from the patient's own daily entries. This report is not a medical assessment.",rNoData:"There are no logs in this period yet.",pdfSaved:"The PDF has been saved.",pdfFail:"The file couldn't be saved right now. You can show the report on screen instead.",planH:"Today's workout",qTime:"How much time do you have?",qPlace:"Where are you?",qNeed:"What does your body need?",moreDay:"More about today",pl_b:"Bed",pl_c:"Chair",pl_f:"Floor",pl_s:"Standing",nd_c:"Calm",nd_m:"Loosen",nd_s:"Strengthen",spare:"Easy on {a}",tired:"Adjusted for low energy",softened:"Softer today, pain is high",learn:"June has noticed that {x} tends to help you. It's in today.",learn0:"Tell June how it felt afterwards, and it learns what helps you.",mdaysL:"movement days in {m}",tabsA:"Tabs",tLog:"Today",tDiary:"Journal",tTrain:"Exercise",tCalm:"Calm",tStat:"Stats",
+helloM:"Good morning",helloD:"Hi",helloE:"Good evening",helloQ:"How does your body feel today?",
+logH:"Today's pain",painA:"Pain from 0 to 10",e0:"0 · none",e10:"10 · worst",qWhere:"Where is it?",qFeel:"What does it feel like?",qSleep:"Last night's sleep",qEnergy:"Energy",qNote:"Note",
+noteP:"Anything that affected today? Weather, stress, activity…",saveOnly:"Just log",savePass:"Create today's workout",
+already:"You've already logged today. Change it if the day has turned.",savedPass:"Saved. The workout below is built around how you feel today.",savedOnly:"Saved. Every entry makes your pattern a little clearer.",
+diaryH:"Journal",diarySub:"What's hard to say out loud has room here. No one else reads it.",qMood:"How are you feeling inside?",qWords:"Your words",wordsP:"What's been hard today? What helped?",qAffect:"What affected it",dsave:"Save to journal",
+dNeed:"Write a few words or pick a feeling first.",dSaved:"Saved to your journal.",earlierH:"Earlier pages",searchP:"Search your journal",painN:"pain {n}",
+del:"Delete",delSure:"Sure? Tap again to delete",noHit:"Nothing found",noHitS:"Try another word.",emptyD:"Empty pages",emptyDS:"Your first entry will appear here.",
+noPass:"No workout yet",noPassS:"Check in under Today and tap <b>Create today's workout</b>, and a workout is built around how you feel right now.",toLog:"Go to today's check-in",
+approx:"about {n} min",min:"{n} min",doneToday:"Done for today",feltX:" · felt {x}",wellDone:". Nicely done.",reroll:"Another workout",start:"Start workout",again:"Do it again",
+safe:"Move in a range that feels okay. Some discomfort can be normal, but stop if the pain turns sharp, spreads or increases during the workout.",
+libH:"Exercise library",libSub:"All exercises, sorted by where they help. Try one at a time whenever you like.",gentle:"gentle",try:"Try",doneH:"Completed workouts",feltAfter:" · felt {x} afterwards",doneEmpty:"Your completed workouts will collect here.",
+quit:"Close",stepOf:"Exercise {a} of {b}",back:"Back",skip:"Skip",go:"Start",pause:"Pause",resume:"Resume",ownPace:"<b>{r}</b> at your own pace",
+done:"Done",fine:"Nice",fineS:"How did it feel? If it felt good, it could become a habit.",bravo:"Well done",bravoS:"How does your body feel now compared to before?",
+calmH:"Breathe with the cushion",calmSub:"Breathe in as it grows, out as it shrinks. A longer out-breath helps your body wind down.",ready:"Ready",bStart:"Start breathing",cancel:"Stop",
+inh:"Breathe in",exh:"Breathe out",bDone:"Well done",bDoneS:"Notice how your body feels now.",minsLeft:"about {n} minutes left",lastMin:"Last minute",
+tipsH:"When it hurts the most",tipsSub:"Small things to try while the worst passes.",
+statH:"Your pain over time",chartA:"Pain per day",statEmpty:"After a few days, your pattern starts to show.",statN:"{a} of {b} days logged",d7:"7 days",d30:"30 days",d90:"90 days",
+avg:"average pain",best:"best day",passes:"workouts done",areasH:"Where it hurts",areasEmpty:"Choose areas when you log and they'll show up here.",
+insSleep:"After nights of poor sleep your pain averages {b}, compared with {g} after good nights.",insSleep0:"Sleep doesn't seem to drive your pain much right now.",
+insPass:"{a} of {b} workouts left your body feeling better afterwards.",insFlat:"Your pain has been fairly stable over this period.",insDown:"Your pain has gone down since the start of this period.",insUp:"Your pain has been higher lately. That doesn't mean you've done anything wrong.",
+recentH:"Recent days",passDone:"workout done",recentEmpty:"Your days will collect here.",noLogs:"No logs in this period",
+foot:"June is everyday support, not a substitute for care. If your pain is new, has changed or has got much worse, contact your doctor or local health service.",
+reps:"{n} reps",level:"Level {n}",side:"{n} per side",leg:"{n} per leg",dir:"{n} each way"},
+
+es:{app:"June",dataH:"Tus datos",dataS:"Todo lo que registras se guarda solo en este teléfono. Sin cuenta, sin servidor.",dExp:"Guardar una copia",dImp:"Cargar una copia",dDel:"Borrar todos los datos",dDelSure:"¿Seguro? Pulsa otra vez para borrarlo todo",dExpOk:"Tu copia se ha guardado.",dImpOk:"Listo. Se han cargado {n} días.",dImpBad:"No se ha podido leer el archivo. Elige una copia guardada por June.",privL:"Política de privacidad",setH:"Ajustes",settingsA:"Ajustes",setVideo:"Cómo funciona June",setVideoS:"Un minuto sobre tu forma del día, las sesiones y el informe.",introCard:"Mira cómo funciona June",introLen:"Vídeo, 1 min",hideA:"Ocultar",setIntroT:"Mostrar la tarjeta de introducción en el inicio",setLangH:"Idioma",setLangS:"June sigue el idioma de tu teléfono: sueco, inglés o español. Otros idiomas se muestran en inglés.",setAboutH:"Sobre June",videoNote:"El vídeo está en inglés.",learnH:"June te está conociendo",learnS:"Después de siete días tu forma del día será totalmente personal, basada en cómo suele estar tu cuerpo.",learnDay:"Día {n} de 7",prelim:"provisional",palH:"Tu mes en colores",palSub:"Cada muestra es un día. Un color más claro es un día más ligero.",ttDiary:"Diario",ttPass:"Movimiento",ttCalm:"Respira",ttStat:"Tu patrón",tsDiary:"Solo para ti.",tsPass:"Pensado para hoy.",tsCalm:"Una calma que puedes llevar contigo.",tsStat:"Lo que tu cuerpo cuenta con el tiempo.",dayLevel:"nivel {n} de 10",sinceY:"{d} desde ayer",vsY:"Comparado con ayer: {d} puntos",volUp:"{p} % más volumen",volDown:"{p} % más suave",hardUp:"más ejercicios de fuerza",hardDown:"menos ejercicios de fuerza",sameY:"mismo planteamiento que ayer",scoreL:"Forma del día",of100:"de 100",painL:"Dolor",learnN:"June te está conociendo, {n} de 7 días",personal:"Personal para ti",fPainLow:"menos dolor de lo habitual",fPainHigh:"más dolor de lo habitual",fSleepP:"buen sueño",fSleepM:"sueño ligero",fEnP:"buena energía",fEnM:"poca energía",fRec:"recuperación tras la sesión de ayer",fUp:"mejores días últimamente",fDown:"días más duros últimamente",avgScore:"forma media del día",
+repH:"Informe para tu equipo médico",repSub:"Lleva un resumen claro de tu dolor a tu médico o fisioterapeuta.",repOpen:"Crear informe",close:"Cerrar",repPdf:"Descargar PDF",repNotes:"Incluir mis notas",
+rTitle:"Informe de dolor",rPeriod:"{a} a {b}",kDays:"días registrados de {n}",kAvg:"dolor medio, 0 a 10",kRange:"mínimo y máximo",kHigh:"días con dolor 7 o más",rChart:"Dolor por día",rAreas:"Dónde está el dolor",rTypes:"Cómo es el dolor",rSleepH:"Sueño y dolor",rTrain:"Movimiento y ejercicio",rTrainTxt:"{a} sesiones completadas. Después: {b} mejor, {c} igual, {d} peor.",rNotesH:"Notas propias",rOfDays:"{n} días",
+disc:"Elaborado por June a partir de los registros diarios del propio paciente. Este informe no es una valoración médica.",rNoData:"Todavía no hay registros en este periodo.",pdfSaved:"El PDF se ha guardado.",pdfFail:"No se ha podido guardar el archivo ahora. Puedes mostrar el informe en pantalla.",planH:"La sesión de hoy",qTime:"¿Cuánto tiempo tienes?",qPlace:"¿Dónde estás?",qNeed:"¿Qué necesita tu cuerpo?",moreDay:"Más sobre el día",pl_b:"Cama",pl_c:"Silla",pl_f:"Suelo",pl_s:"De pie",nd_c:"Calmar",nd_m:"Soltar",nd_s:"Fortalecer",spare:"Cuida: {a}",tired:"Ajustado a poca energía",softened:"Más suave hoy, el dolor es alto",learn:"June ha notado que {x} suele ayudarte. Hoy está incluido.",learn0:"Cuéntale a June cómo te ha sentado y aprenderá qué te ayuda.",mdaysL:"días de movimiento en {m}",tabsA:"Pestañas",tLog:"Hoy",tDiary:"Diario",tTrain:"Ejercicio",tCalm:"Calma",tStat:"Datos",
+helloM:"Buenos días",helloD:"Hola",helloE:"Buenas noches",helloQ:"¿Cómo está tu cuerpo hoy?",
+logH:"El dolor de hoy",painA:"Dolor de 0 a 10",e0:"0 · nada",e10:"10 · el peor",qWhere:"¿Dónde está?",qFeel:"¿Cómo es?",qSleep:"Sueño anoche",qEnergy:"Energía",qNote:"Nota",
+noteP:"¿Algo que haya influido hoy? Tiempo, estrés, actividad…",saveOnly:"Solo registrar",savePass:"Crear la sesión de hoy",
+already:"Ya has registrado hoy. Cámbialo si el día ha cambiado.",savedPass:"Guardado. La sesión de abajo está pensada para cómo estás hoy.",savedOnly:"Guardado. Cada registro hace tu patrón un poco más claro.",
+diaryH:"Diario",diarySub:"Lo que cuesta decir en voz alta cabe aquí. Nadie más lo lee.",qMood:"¿Cómo te sientes por dentro?",qWords:"Tus palabras",wordsP:"¿Qué ha sido difícil hoy? ¿Qué te ha ayudado?",qAffect:"Qué ha influido",dsave:"Guardar en el diario",
+dNeed:"Escribe unas palabras o elige un sentimiento primero.",dSaved:"Guardado en tu diario.",earlierH:"Páginas anteriores",searchP:"Buscar en el diario",painN:"dolor {n}",
+del:"Borrar",delSure:"¿Seguro? Pulsa otra vez para borrar",noHit:"Sin resultados",noHitS:"Prueba otra palabra.",emptyD:"Páginas en blanco",emptyDS:"Tu primera nota aparecerá aquí.",
+noPass:"Aún no hay sesión",noPassS:"Haz tu registro en Hoy y pulsa <b>Crear la sesión de hoy</b>, y se creará una sesión según cómo estás hoy.",toLog:"Ir al registro de hoy",
+approx:"unos {n} min",min:"{n} min",doneToday:"Hecho por hoy",feltX:" · {x}",wellDone:". ¡Buen trabajo!",reroll:"Otra sesión",start:"Empezar sesión",again:"Repetir",
+safe:"Muévete en un rango que te resulte cómodo. Algo de molestia puede ser normal, pero para si el dolor se vuelve agudo, se irradia o aumenta durante la sesión.",
+libH:"Biblioteca de ejercicios",libSub:"Todos los ejercicios, ordenados por la zona en la que ayudan. Prueba uno cuando quieras.",gentle:"suave",try:"Probar",doneH:"Sesiones hechas",feltAfter:" · después: {x}",doneEmpty:"Aquí se reunirán tus sesiones completadas.",
+quit:"Salir",stepOf:"Ejercicio {a} de {b}",back:"Atrás",skip:"Saltar",go:"Empezar",pause:"Pausa",resume:"Seguir",ownPace:"<b>{r}</b> a tu ritmo",
+done:"Hecho",fine:"Muy bien",fineS:"¿Qué tal? Si te ha sentado bien, puede convertirse en un hábito.",bravo:"¡Bien hecho!",bravoS:"¿Cómo se siente tu cuerpo ahora comparado con antes?",
+calmH:"Respira con el cojín",calmSub:"Inspira mientras crece y espira mientras se encoge. Una espiración más larga ayuda al cuerpo a relajarse.",ready:"Listo",bStart:"Empezar a respirar",cancel:"Parar",
+inh:"Inspira",exh:"Espira",bDone:"Bien hecho",bDoneS:"Fíjate en cómo se siente tu cuerpo ahora.",minsLeft:"quedan unos {n} minutos",lastMin:"Último minuto",
+tipsH:"Cuando más duele",tipsSub:"Pequeñas cosas que probar mientras pasa lo peor.",
+statH:"Tu dolor en el tiempo",chartA:"Dolor por día",statEmpty:"En unos días empieza a verse tu patrón.",statN:"{a} de {b} días registrados",d7:"7 días",d30:"30 días",d90:"90 días",
+avg:"dolor medio",best:"mejor día",passes:"sesiones",areasH:"Dónde duele",areasEmpty:"Elige zonas al registrar y aparecerán aquí.",
+insSleep:"Tras noches de mal sueño, tu dolor medio es {b}, frente a {g} tras noches buenas.",insSleep0:"Ahora mismo el sueño no parece influir mucho en tu dolor.",
+insPass:"{a} de {b} sesiones te han dejado mejor después.",insFlat:"Tu dolor se ha mantenido bastante estable en este periodo.",insDown:"Tu dolor ha bajado desde el inicio del periodo.",insUp:"Tu dolor ha estado más alto últimamente. Eso no significa que hayas hecho nada mal.",
+recentH:"Últimos días",passDone:"sesión hecha",recentEmpty:"Aquí se reunirán tus días.",noLogs:"No hay registros en este periodo",
+foot:"June es un apoyo para el día a día, no sustituye la atención médica. Si el dolor es nuevo, ha cambiado o ha empeorado mucho, contacta con tu médico o centro de salud.",
+reps:"{n} rep.",level:"Nivel {n}",side:"{n} por lado",leg:"{n} por pierna",dir:"{n} en cada sentido"}
+};
+const t=(k,p)=>{let s=(S[LANG][k]??S.en[k]??k);if(p)for(const x in p)s=s.split("{"+x+"}").join(p[x]);return s};
+
+/* Värden sparas med svenska nycklar, visas på valt språk */
+const TR={
+"Nacke":["Neck","Cuello"],"Axlar":["Shoulders","Hombros"],"Övre rygg":["Upper back","Espalda alta"],"Ländrygg":["Lower back","Zona lumbar"],"Höfter":["Hips","Caderas"],
+"Knän":["Knees","Rodillas"],"Händer":["Hands","Manos"],"Fötter":["Feet","Pies"],"Huvud":["Head","Cabeza"],"Alla":["All","Todo"],"Avslappning":["Relaxation","Relajación"],
+"Molande":["Aching","Sordo"],"Stel":["Stiff","Rígido"],"Stickande":["Stabbing","Punzante"],"Brännande":["Burning","Quemante"],"Pulserande":["Throbbing","Pulsátil"],"Trött i kroppen":["Worn out","Agotamiento"],
+"Lugn":["Calm","Calma"],"Hoppfull":["Hopeful","Esperanza"],"Glad":["Happy","Alegría"],"Trött":["Tired","Cansancio"],"Orolig":["Worried","Inquietud"],"Ledsen":["Sad","Tristeza"],"Irriterad":["Irritated","Irritación"],"Uppgiven":["Defeated","Desánimo"],
+"Sömn":["Sleep","Sueño"],"Stress":["Stress","Estrés"],"Väder":["Weather","Tiempo"],"Jobb":["Work","Trabajo"],"Rörelse":["Movement","Movimiento"],"Mat":["Food","Comida"],"Socialt":["Social","Vida social"],"Vila":["Rest","Descanso"],
+"Bättre":["better","mejor"],"Samma":["the same","igual"],"Sämre":["worse","peor"]};
+const L=v=>LANG==="sv"?v:(TR[v]?.[LANG==="en"?0:1]??v);
+const BTN={"Bättre":["Bättre","Better","Mejor"],"Samma":["Samma","Same","Igual"],"Sämre":["Sämre","Worse","Peor"]};
+const LI=SUP.indexOf(LANG);
+
+const AREAS=["Nacke","Axlar","Övre rygg","Ländrygg","Höfter","Knän","Händer","Fötter","Huvud"];
+const TYPES=["Molande","Stel","Stickande","Brännande","Pulserande","Trött i kroppen"];
+const MOODS=["Lugn","Hoppfull","Glad","Trött","Orolig","Ledsen","Irriterad","Uppgiven"];
+const DTAGS=["Sömn","Stress","Väder","Jobb","Rörelse","Mat","Socialt","Vila"];
+const WORDS={sv:["Ingen","Knappt","Lätt","Lätt","Märkbar","Måttlig","Måttlig","Tung","Tung","Svår","Värsta"],
+en:["None","Barely","Mild","Mild","Noticeable","Moderate","Moderate","Heavy","Heavy","Severe","Worst"],
+es:["Nada","Apenas","Leve","Leve","Notable","Moderado","Moderado","Fuerte","Fuerte","Intenso","El peor"]}[LANG];
+const SLEEP={sv:["Usel","Dålig","Okej","Bra","Toppen"],en:["Awful","Poor","Okay","Good","Great"],es:["Fatal","Mal","Normal","Bien","Genial"]}[LANG];
+const EN={sv:["Tom","Låg","Okej","God","Pigg"],en:["Empty","Low","Okay","Good","Lively"],es:["Nula","Baja","Normal","Buena","Mucha"]}[LANG];
+const TIPS={
+sv:[["Byt läge långsamt","Små lägesbyten varannan halvtimme är ofta snällare än att ligga helt still."],["Värme eller svalka","En varm vetekudde eller en sval handduk mot det ömma området. Välj det som känns skönt."],["Andas längre ut än in","Prova kudden ovan. Långsam utandning kan sänka spänningen i hela kroppen."],["Sänk ribban för idag","Välj en enda sak som måste bli gjord. Resten får vänta till en mjukare dag."],["Säg det till någon","Skicka ett sms till någon du litar på. Ensam värk känns ofta tyngre."]],
+en:[["Change position slowly","Small shifts every half hour are often kinder than lying completely still."],["Warmth or coolness","A warm wheat bag or a cool towel on the sore spot. Pick whichever feels good."],["Breathe out longer than in","Try the cushion above. Slow out-breaths can ease tension in the whole body."],["Lower the bar for today","Pick one thing that has to get done. The rest can wait for a softer day."],["Tell someone","Text someone you trust. Pain carried alone often feels heavier."]],
+es:[["Cambia de postura despacio","Pequeños cambios cada media hora suelen sentar mejor que quedarse completamente quieto."],["Calor o frescor","Un saco térmico caliente o una toalla fresca sobre la zona dolorida. Elige lo que te alivie."],["Espira más largo que inspiras","Prueba el cojín de arriba. Espirar despacio puede soltar la tensión de todo el cuerpo."],["Baja el listón hoy","Elige una sola cosa que tenga que hacerse. Lo demás puede esperar a un día más suave."],["Cuéntaselo a alguien","Escribe a alguien de confianza. El dolor a solas suele pesar más."]]}[LANG];
+const TIERS={
+sv:[["Vilsam dag","En dag för andning och små rörelser. Vila räknas också."],["Mjuk dag","Rörlighet i lugnt tempo. Ingenting som pressar."],["Stabil dag","Rörlighet och lite styrka, i din takt."],["Stark dag","Kroppen har mer att ge idag. Fortfarande på dina villkor."]],
+en:[["Rest day","A day for breathing and small movements. Rest counts too."],["Gentle day","Mobility at a calm pace. Nothing that pushes."],["Steady day","Mobility and a little strength, at your pace."],["Strong day","Your body has more to give today. Still on your terms."]],
+es:[["Día de descanso","Un día para respirar y moverse poco. Descansar también cuenta."],["Día suave","Movilidad a ritmo tranquilo. Nada que fuerce."],["Día estable","Movilidad y algo de fuerza, a tu ritmo."],["Día fuerte","Hoy tu cuerpo tiene más para dar. Siempre a tu manera."]]}[LANG].map((x,i)=>({t:x[0],s:x[1],c:["#dcbcb3","#c4949a","#94676b","#4e3f38"][i],k:["#4e3f38","#fdf8f2","#fdf8f2","#f7f0e8"][i]}));
+
+/* Övningsbank. n = svenskt id (sparas), N = [sv,en,es], H = [sv,en,es], r = [antal,typ] */
+const EX=[
+{n:"Lugn magandning",a:["alla"],lv:0,t:120,N:["Lugn magandning","Calm belly breathing","Respiración abdominal"],H:["Ligg eller sitt bekvämt. Andas in genom näsan i fyra, ut i sex. Låt magen röra sig.","Lie or sit comfortably. Breathe in through your nose for four, out for six. Let your belly move.","Túmbate o siéntate cómodamente. Inspira por la nariz contando cuatro y espira contando seis. Deja que se mueva el abdomen."]},
+{n:"Kroppsskanning",a:["alla"],lv:0,t:120,N:["Kroppsskanning","Body scan","Escaneo corporal"],H:["Blunda. Flytta uppmärksamheten långsamt från fötterna till huvudet och släpp spänning där du kan.","Close your eyes. Slowly move your attention from your feet to your head and let go of tension where you can.","Cierra los ojos. Lleva la atención despacio de los pies a la cabeza y suelta la tensión donde puedas."]},
+{n:"Hakindrag",a:["Nacke","Huvud"],lv:0,r:[8,"reps"],t:60,N:["Hakindrag","Chin tucks","Retracción de barbilla"],H:["Sitt rakt. Dra hakan sakta bakåt som en dubbelhaka, håll två sekunder, släpp.","Sit tall. Slowly draw your chin back as if making a double chin, hold for two seconds, release.","Siéntate erguido. Lleva la barbilla hacia atrás despacio, como haciendo papada, mantén dos segundos y suelta."]},
+{n:"Nacke åt sidan",a:["Nacke","Huvud"],lv:0,t:60,N:["Nacke åt sidan","Side neck stretch","Estiramiento lateral de cuello"],H:["Låt örat sjunka mot axeln tills det drar mjukt. 30 sekunder per sida, ingen smärta.","Let your ear sink towards your shoulder until you feel a gentle pull. 30 seconds each side, no pain.","Deja caer la oreja hacia el hombro hasta notar un estiramiento suave. 30 segundos por lado, sin dolor."]},
+{n:"Axelrullningar",a:["Axlar","Nacke"],lv:0,r:[10,"reps"],t:45,N:["Axelrullningar","Shoulder rolls","Círculos de hombros"],H:["Rulla axlarna långsamt bakåt i stora cirklar. Andas lugnt.","Roll your shoulders slowly backwards in big circles. Breathe calmly.","Gira los hombros despacio hacia atrás en círculos amplios. Respira con calma."]},
+{n:"Skulderbladsdrag",a:["Axlar","Övre rygg"],lv:0,r:[10,"reps"],t:50,N:["Skulderbladsdrag","Shoulder blade squeeze","Juntar escápulas"],H:["Dra ihop skulderbladen mjukt bakåt och nedåt, håll två sekunder, släpp.","Gently draw your shoulder blades back and down, hold for two seconds, release.","Junta suavemente las escápulas hacia atrás y abajo, mantén dos segundos y suelta."]},
+{n:"Väggänglar",a:["Axlar","Övre rygg"],lv:1,r:[8,"reps"],t:60,N:["Väggänglar","Wall angels","Ángeles en la pared"],H:["Stå med ryggen mot väggen, armarna i W. Glid uppåt så långt det känns okej, sedan ner.","Stand with your back against a wall, arms in a W. Slide up as far as feels okay, then down.","De pie con la espalda contra la pared y los brazos en W. Desliza hacia arriba hasta donde te resulte cómodo y baja."]},
+{n:"Katt och ko",a:["Övre rygg","Ländrygg"],lv:0,r:[8,"reps"],t:60,N:["Katt och ko","Cat-cow","Gato-vaca"],H:["På alla fyra: runda ryggen upp mot taket, svanka sedan mjukt. Följ andningen.","On all fours: round your back up towards the ceiling, then gently arch. Follow your breath.","A cuatro patas: redondea la espalda hacia el techo y luego arquéala suavemente. Sigue tu respiración."]},
+{n:"Bröstöppnare",a:["Övre rygg","Axlar"],lv:0,t:60,N:["Bröstöppnare","Open book","Libro abierto"],H:["Ligg på sidan med knäna böjda. Öppna överarmen bakåt som en bok, 3 per sida.","Lie on your side with knees bent. Open your top arm backwards like a book, 3 each side.","Túmbate de lado con las rodillas dobladas. Abre el brazo de arriba hacia atrás como un libro, 3 por lado."]},
+{n:"Bäckentippning",a:["Ländrygg","Höfter"],lv:0,r:[10,"reps"],t:60,N:["Bäckentippning","Pelvic tilts","Báscula pélvica"],H:["Ligg på rygg med böjda knän. Platta ländryggen mot golvet, släpp. Litet och mjukt.","Lie on your back with knees bent. Flatten your lower back to the floor, release. Small and soft.","Boca arriba con las rodillas dobladas. Pega la zona lumbar al suelo y suelta. Movimiento pequeño y suave."]},
+{n:"Knän mot bröstet",a:["Ländrygg","Höfter"],lv:0,t:60,N:["Knän mot bröstet","Knees to chest","Rodillas al pecho"],H:["Ligg på rygg och håll om knäna. Gunga lätt från sida till sida.","Lie on your back and hug your knees. Rock gently from side to side.","Boca arriba, abraza las rodillas. Balancéate suavemente de lado a lado."]},
+{n:"Liggande knävridning",a:["Ländrygg","Höfter"],lv:0,r:[6,"side"],t:75,N:["Liggande knävridning","Lying knee rotation","Rotación de rodillas tumbado"],H:["Ligg på rygg, knäna böjda. Låt dem falla långsamt åt ena sidan, sedan andra.","On your back with knees bent. Let them fall slowly to one side, then the other.","Boca arriba con las rodillas dobladas. Déjalas caer despacio hacia un lado y luego al otro."]},
+{n:"Fågelhunden",a:["Ländrygg","Övre rygg"],lv:1,r:[6,"side"],t:90,N:["Fågelhunden","Bird dog","Perro de caza"],H:["På alla fyra: sträck motsatt arm och ben långsamt, håll två sekunder. Håll ryggen stilla.","On all fours: slowly extend the opposite arm and leg, hold for two seconds. Keep your back still.","A cuatro patas: extiende despacio el brazo y la pierna contrarios, mantén dos segundos. Mantén la espalda quieta."]},
+{n:"Höftlyft",a:["Ländrygg","Höfter","Knän"],lv:1,r:[10,"reps"],t:75,N:["Höftlyft","Glute bridge","Puente de glúteos"],H:["Ligg på rygg, fötterna i golvet. Lyft höften lugnt, sänk ner ryggkota för ryggkota.","On your back, feet on the floor. Lift your hips calmly, then lower one vertebra at a time.","Boca arriba, pies en el suelo. Eleva la cadera con calma y baja vértebra a vértebra."]},
+{n:"Liggande fjäril",a:["Höfter"],lv:0,t:60,N:["Liggande fjäril","Reclined butterfly","Mariposa tumbada"],H:["Ligg på rygg med fotsulorna ihop och låt knäna falla ut. Stöd under knäna om det behövs.","Lie on your back with the soles of your feet together and let your knees fall out. Support them if needed.","Boca arriba, junta las plantas de los pies y deja caer las rodillas hacia fuera. Apóyalas si lo necesitas."]},
+{n:"Musslan",a:["Höfter","Knän"],lv:1,r:[10,"side"],t:90,N:["Musslan","Clamshell","Almeja"],H:["Ligg på sidan med böjda knän. Öppna övre knät som ett musselskal, fötterna kvar ihop.","Lie on your side with knees bent. Open the top knee like a clamshell, keeping your feet together.","De lado con las rodillas dobladas. Abre la rodilla de arriba como una almeja, con los pies juntos."]},
+{n:"Hälglidningar",a:["Knän","Höfter"],lv:0,r:[10,"leg"],t:75,N:["Hälglidningar","Heel slides","Deslizamiento de talón"],H:["Ligg på rygg. Låt hälen glida mot rumpan och ut igen, långsamt.","Lie on your back. Slide your heel towards your bottom and out again, slowly.","Boca arriba. Desliza el talón hacia los glúteos y vuelve a estirar, despacio."]},
+{n:"Sitt till stå",a:["Knän","Höfter"],lv:1,r:[8,"reps"],t:75,N:["Sitt till stå","Sit to stand","Sentarse y levantarse"],H:["Res dig från en stol utan att ta i med armarna om det går, sätt dig långsamt.","Rise from a chair without using your arms if you can, then sit down slowly.","Levántate de una silla sin ayudarte de los brazos si puedes y siéntate despacio."]},
+{n:"Handledscirklar",a:["Händer"],lv:0,r:[10,"dir"],t:45,N:["Handledscirklar","Wrist circles","Círculos de muñeca"],H:["Rita mjuka cirklar med händerna, åt båda hållen.","Draw soft circles with your hands, in both directions.","Dibuja círculos suaves con las manos, en ambos sentidos."]},
+{n:"Knyt och spreta",a:["Händer"],lv:0,r:[10,"reps"],t:45,N:["Knyt och spreta","Fist and spread","Cerrar y abrir"],H:["Knyt händerna lätt, öppna sedan och spreta fingrarna brett.","Make a loose fist, then open and spread your fingers wide.","Cierra el puño sin apretar y luego abre y separa bien los dedos."]},
+{n:"Fotledscirklar",a:["Fötter","Knän"],lv:0,r:[10,"dir"],t:60,N:["Fotledscirklar","Ankle circles","Círculos de tobillo"],H:["Sitt och rita cirklar med foten. Byt håll och fot.","Sit and draw circles with your foot. Change direction and foot.","Sentado, dibuja círculos con el pie. Cambia de sentido y de pie."]},
+{n:"Tåhävningar",a:["Fötter","Knän"],lv:1,r:[10,"reps"],t:50,N:["Tåhävningar","Calf raises","Elevaciones de talón"],H:["Håll i en stol. Gå upp på tå långsamt och sänk dig kontrollerat.","Hold on to a chair. Rise slowly onto your toes and lower with control.","Apóyate en una silla. Sube despacio de puntillas y baja con control."]},
+{n:"Sittande bålvridning",a:["Övre rygg","Ländrygg"],lv:0,r:[6,"side"],t:60,N:["Sittande bålvridning","Seated twist","Rotación sentado"],H:["Sitt rakt med fötterna i golvet. Vrid överkroppen långsamt åt ena hållet, sedan det andra.","Sit tall with your feet on the floor. Slowly turn your upper body to one side, then the other.","Siéntate erguido con los pies en el suelo. Gira despacio el tronco hacia un lado y luego al otro."]},
+{n:"Knästräckning sittande",a:["Knän","Höfter"],lv:0,r:[10,"leg"],t:75,N:["Knästräckning sittande","Seated knee extension","Extensión de rodilla sentado"],H:["Sitt på en stol. Sträck ena benet långsamt, håll två sekunder, sänk.","Sit on a chair. Straighten one leg slowly, hold for two seconds, lower.","Sentado en una silla, estira una pierna despacio, mantén dos segundos y baja."]},
+{n:"Sittande marsch",a:["Höfter","Knän"],lv:1,t:60,N:["Sittande marsch","Seated march","Marcha sentado"],H:["Sitt rakt och lyft knäna växelvis, som en långsam marsch.","Sit tall and lift your knees one at a time, like a slow march.","Siéntate erguido y levanta las rodillas de forma alterna, como una marcha lenta."]},
+{n:"Stående höftcirklar",a:["Höfter","Ländrygg"],lv:0,r:[8,"dir"],t:60,N:["Stående höftcirklar","Standing hip circles","Círculos de cadera de pie"],H:["Händerna på höfterna. Rita långsamma cirklar med bäckenet.","Hands on your hips. Draw slow circles with your pelvis.","Con las manos en la cadera, dibuja círculos lentos con la pelvis."]},
+{n:"Armhävning mot vägg",a:["Axlar","Övre rygg","Händer"],lv:1,r:[8,"reps"],t:60,N:["Armhävning mot vägg","Wall push-ups","Flexiones en la pared"],H:["Händerna mot väggen i axelhöjd. Böj armarna långsamt och tryck tillbaka.","Hands on the wall at shoulder height. Bend your arms slowly and push back.","Manos en la pared a la altura de los hombros. Dobla los brazos despacio y empuja."]},
+{n:"Vadstretch mot vägg",a:["Fötter","Knän"],lv:0,t:60,N:["Vadstretch mot vägg","Calf stretch","Estiramiento de gemelo"],H:["Luta dig mot väggen med ena benet bakåt och hälen i golvet. 30 sekunder per sida.","Lean on the wall with one leg back and the heel down. 30 seconds per side.","Apóyate en la pared con una pierna atrás y el talón en el suelo. 30 segundos por lado."]},
+{n:"Lugn promenad",a:["alla"],lv:1,t:480,N:["Lugn promenad","Easy walk","Paseo tranquilo"],H:["Gå i ett tempo där du kan prata obehindrat. Vänd hemåt om värken ökar.","Walk at a pace where you can talk easily. Head home if the pain increases.","Camina a un ritmo en el que puedas hablar sin esfuerzo. Vuelve si el dolor aumenta."]}
+];
+/* plats: b säng, c stol, f golv, s stående · fokus: c lugna, m mjuka upp, s stärka */
+const META={"Lugn magandning":["bcfs","c"],"Kroppsskanning":["bcf","c"],"Hakindrag":["bcs","m"],"Nacke åt sidan":["cs","m"],"Axelrullningar":["cs","m"],"Skulderbladsdrag":["bcs","s"],"Väggänglar":["s","s"],"Katt och ko":["f","m"],"Bröstöppnare":["bf","m"],"Bäckentippning":["bf","m"],"Knän mot bröstet":["bf","c"],"Liggande knävridning":["bf","m"],"Fågelhunden":["f","s"],"Höftlyft":["bf","s"],"Liggande fjäril":["bf","c"],"Musslan":["bf","s"],"Hälglidningar":["bf","m"],"Sitt till stå":["c","s"],"Handledscirklar":["bcs","m"],"Knyt och spreta":["bcs","m"],"Fotledscirklar":["bc","m"],"Tåhävningar":["s","s"],"Sittande bålvridning":["c","m"],"Knästräckning sittande":["c","s"],"Sittande marsch":["c","s"],"Stående höftcirklar":["s","m"],"Armhävning mot vägg":["s","s"],"Vadstretch mot vägg":["s","m"],"Lugn promenad":["s","s"]};
+EX.forEach(e=>{const m=META[e.n]||["bcfs","m"];e.p=m[0];e.g=m[1]});
+const xn=e=>e.N[LI],xh=e=>e.H[LI];
+const scl=e=>e.g==="c"&&e.lv===0&&e.a.includes("alla");
+const et=(e,m)=>Math.round(e.t*(m&&!scl(e)?m:1));
+const dose=(e,m)=>e.r?t(e.r[1],{n:Math.max(3,Math.round(e.r[0]*(m||1)))}):(et(e,m)<120?et(e,m)+" s":t("min",{n:Math.round(et(e,m)/60)}));
+const lvl=sc=>Math.max(1,Math.ceil(sc/10));
+
+/* ================= Grund ================= */
+const LS="mjuka-dagar-logs-v1",LSD="mjuka-dagar-diary-v1";
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const key=d=>{const x=d||new Date();return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
+const parse=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
+const cap=s=>s.replace(/^./,c=>c.toUpperCase());
+const fmt=k=>parse(k).toLocaleDateString(LOC,{weekday:"long",day:"numeric",month:"long"});
+const num=x=>x.toLocaleString(LOC,{minimumFractionDigits:1,maximumFractionDigits:1});
+const col=p=>p<=2?"#dcbcb3":p<=4?"#d2a3a7":p<=6?"#bd8990":p<=8?"#94676b":"#4e3f38";
+
+/* Fasta texter */
+document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+document.querySelectorAll("[data-ip]").forEach(e=>{e.placeholder=t(e.dataset.ip);if(e.hasAttribute("aria-label"))e.setAttribute("aria-label",t(e.dataset.ip))});
+document.querySelectorAll("[data-ia]").forEach(e=>e.setAttribute("aria-label",t(e.dataset.ia)));
+$("bt").textContent=t("ready");
+
+let logs={},diary={},db=null,uid=null,view="log",range=30;
+const draft={pain:3,areas:[],types:[],sleep:null,energy:null,note:"",time:10,place:"c",need:"m"};
+const dd={mood:[],tags:[]};
+function lsLoad(){try{logs=JSON.parse(localStorage.getItem(LS)||"{}")||{}}catch(e){logs={}}try{diary=JSON.parse(localStorage.getItem(LSD)||"{}")||{}}catch(e){diary={}}}
+function lsSave(){try{localStorage.setItem(LS,JSON.stringify(logs));localStorage.setItem(LSD,JSON.stringify(diary))}catch(e){}}
+
+/* chips: ids sparas, etiketter översätts */
+const chips=(el,ids,sel,multi,labels)=>{el.innerHTML=ids.map((v,i)=>`<button class="chip" data-i="${i}" aria-pressed="${multi?sel.includes(v):sel===i}">${esc(labels?labels[i]:L(v))}</button>`).join("")};
+
+/* ================= Dagbok ================= */
+function drawDiaryForm(){chips($("moods"),MOODS,dd.mood,true);chips($("dtags"),DTAGS,dd.tags,true)}
+const dToggle=(id,list,f)=>$(id).addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const v=list[+b.dataset.i],a=dd[f];a.includes(v)?a.splice(a.indexOf(v),1):a.push(v);drawDiaryForm()});
+dToggle("moods",MOODS,"mood");dToggle("dtags",DTAGS,"tags");
+$("dsave").addEventListener("click",()=>{
+  const text=$("dtext").value.trim();
+  if(!text&&!dd.mood.length){$("dmsg").textContent=t("dNeed");return}
+  const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  const e={id,date:key(),at:Date.now(),text:text.slice(0,4000),mood:[...dd.mood],tags:[...dd.tags]};
+  diary[id]=e;lsSave();dput(e);
+  $("dtext").value="";dd.mood=[];dd.tags=[];drawDiaryForm();drawDiary();
+  $("dmsg").textContent=t("dSaved");
+});
+let sure=null;
+function drawDiary(){
+  const q=$("dsearch").value.trim().toLowerCase();
+  const all=Object.values(diary).sort((a,b)=>b.at-a.at).filter(e=>!q||(e.text+" "+e.mood.map(L).join(" ")+" "+e.tags.map(L).join(" ")).toLowerCase().includes(q));
+  $("dlist").innerHTML=all.length?all.slice(0,60).map(e=>{const p=logs[e.date];return`<div class="entry"><div class="ehead"><b>${esc(cap(fmt(e.date)))}</b><span>${new Date(e.at).toLocaleTimeString(LOC,{hour:"2-digit",minute:"2-digit"})}${p?" · "+esc(t("painN",{n:p.pain})):""}</span></div>
+   ${e.text?`<p>${esc(e.text)}</p>`:""}<div class="tags">${e.mood.map(m=>`<span class="tag mood">${esc(L(m))}</span>`).join("")}${e.tags.map(x=>`<span class="tag">${esc(L(x))}</span>`).join("")}</div>
+   <button class="del ${sure===e.id?"sure":""}" data-id="${esc(e.id)}">${esc(t(sure===e.id?"delSure":"del"))}</button></div>`}).join("")
+   :`<div class="empty"><div class="puff">${esc(t(q?"noHit":"emptyD"))}</div><p>${esc(t(q?"noHitS":"emptyDS"))}</p></div>`;
+}
+$("dsearch").addEventListener("input",drawDiary);
+$("dlist").addEventListener("click",e=>{const b=e.target.closest(".del");if(!b)return;const id=b.dataset.id;
+  if(sure===id){delete diary[id];lsSave();ddel(id);sure=null}else sure=id;drawDiary()});
+
+/* ================= June-score ================= */
+const dayOff=(k,n)=>{const d=parse(k);d.setDate(d.getDate()+n);return key(d)};
+const band=s=>s<30?0:s<60?1:s<80?2:3;
+const STOPS=[[0,[120,84,90]],[30,[160,108,117]],[55,[200,140,148]],[80,[230,186,188]],[100,[246,222,216]]];
+const dayCol=s=>{let i=0;while(i<STOPS.length-2&&s>STOPS[i+1][0])i++;const [a,ca]=STOPS[i],[b,cb]=STOPS[i+1],f=Math.max(0,Math.min(1,(s-a)/(b-a)));return"rgb("+ca.map((v,j)=>Math.round(v+(cb[j]-v)*f)).join(",")+")"};
+const dayInk=s=>s<50?"#fbf6ea":"#3d2a2c";
+function scoreOf(d,k){
+  const hist=[];for(let i=1;i<=30;i++){const l=logs[dayOff(k,-i)];if(l)hist.push(l.pain)}
+  const n=hist.length,base=n>=3?hist.reduce((a,b)=>a+b,0)/n:5,f=[];
+  const pp=Math.round((base-d.pain)*6+(5-d.pain)*3);f.push({v:pp,k:pp>=0?"fPainLow":"fPainHigh"});
+  if(d.sleep!=null&&d.sleep!==2)f.push({v:(d.sleep-2)*5,k:d.sleep>2?"fSleepP":"fSleepM"});
+  if(d.energy!=null&&d.energy!==2)f.push({v:(d.energy-2)*5,k:d.energy>2?"fEnP":"fEnM"});
+  const y=logs[dayOff(k,-1)];if(y&&y.done&&y.pass&&y.pass.tier>=2)f.push({v:-6,k:"fRec"});
+  const l3=[1,2,3].map(i=>logs[dayOff(k,-i)]).filter(Boolean).map(l=>l.pain);
+  if(n>=5&&l3.length>=2){const a=l3.reduce((x,z)=>x+z,0)/l3.length;if(a<base-.7)f.push({v:4,k:"fUp"});else if(a>base+.7)f.push({v:-4,k:"fDown"})}
+  const s=Math.max(0,Math.min(100,Math.round(50+f.reduce((a,b)=>a+b.v,0))));
+  return{s,f:f.filter(x=>x.v).sort((a,b)=>Math.abs(b.v)-Math.abs(a.v)),n};
+}
+function updateScore(){
+  const r=scoreOf(draft,key()),b=band(r.s),T=TIERS[b];
+  $("pv").textContent=r.s;$("pv2").textContent=r.s;
+  const past=Object.keys(logs).filter(k=>k<key()).sort(),learn=past.length<7,H=$("hero");H.dataset.learn=learn?"1":"0";
+  document.querySelector(".sc em").textContent=learn?t("scoreL")+" · "+t("prelim"):t("scoreL");
+  if(learn){const nd=past.length+1;$("lkd").textContent=t("learnDay",{n:nd});
+    $("lkrow").innerHTML=[...Array(7)].map((_,i)=>{if(i<past.length){const l=logs[past[i]];const sc=l.score??scoreOf(l,past[i]).s;return`<div><i style="background:${dayCol(sc)}"></i><b>${i+1}</b></div>`}
+      if(i===past.length)return`<div class="now"><i style="background:${dayCol(r.s)}"></i><b>${i+1}</b></div>`;return`<div class="todo"><i></i><b>${i+1}</b></div>`}).join("")}const R=document.documentElement.style;R.setProperty("--day",dayCol(r.s));R.setProperty("--dayInk",dayInk(r.s));$("chipday").textContent=T.t+" · "+r.s+"/100";$("pcode").textContent=T.t;
+  const ys=logs[dayOff(key(),-1)]?.score,dy=ys!=null?r.s-ys:null;
+  $("factors").innerHTML=(dy?`<span class="${dy>0?"up":""}"><b>${dy>0?"+":"-"}${Math.abs(dy)}</b> ${esc(t("sinceY",{d:""}).trim())}</span>`:"")+r.f.slice(0,dy?1:2).map(x=>`<span class="${x.v>0?"up":""}">${x.v>0?"+":"-"}${Math.abs(x.v)} ${esc(t(x.k))}</span>`).join("");
+  return r;
+}
+/* ================= Logg ================= */
+const blobBg=p=>`radial-gradient(120% 90% at 30% 20%,rgba(255,255,255,.14),transparent 60%),${col(p)}`;
+
+function drawLog(){
+  $("pnum").textContent=draft.pain;$("pw").textContent=WORDS[draft.pain];$("pain").value=draft.pain;
+  chips($("areas"),AREAS,draft.areas,true);chips($("types"),TYPES,draft.types,true);
+  chips($("sleep"),SLEEP,draft.sleep,false,SLEEP);chips($("energy"),EN,draft.energy,false,EN);
+  $("note").value=draft.note;updateScore();
+}
+const TIMES=[5,10,20],PLACES=["b","c","f","s"],NEEDS=["c","m","s"];
+function segs(){
+  $("ptime").innerHTML=TIMES.map(v=>`<button class="chip" data-v="${v}" aria-pressed="${draft.time===v}">${esc(t("min",{n:v}))}</button>`).join("");
+  $("pplace").innerHTML=PLACES.map(v=>`<button class="chip" data-v="${v}" aria-pressed="${draft.place===v}">${esc(t("pl_"+v))}</button>`).join("");
+  $("pneed").innerHTML=NEEDS.map(v=>`<button class="chip" data-v="${v}" aria-pressed="${draft.need===v}">${esc(t("nd_"+v))}</button>`).join("");
+}
+[["ptime","time",Number],["pplace","place",String],["pneed","need",String]].forEach(([id,f,cv])=>$(id).addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;draft[f]=cv(b.dataset.v);segs()}));
+function loadToday(){
+  const last=Object.values(logs).filter(l=>l.plan).sort((a,b)=>b.date.localeCompare(a.date))[0];
+  if(last)Object.assign(draft,last.plan);
+  const x=logs[key()];
+  if(x){Object.assign(draft,{pain:x.pain,areas:[...(x.areas||[])],types:[...(x.types||[])],sleep:x.sleep??null,energy:x.energy??null,note:x.note||""});$("saved").textContent=t("already")}
+  drawLog();segs();
+}
+$("pain").addEventListener("input",e=>{draft.pain=+e.target.value;$("pnum").textContent=draft.pain;$("pw").textContent=WORDS[draft.pain];updateScore()});
+const toggle=(id,list,field,multi,labels)=>$(id).addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const i=+b.dataset.i;
+  if(multi){const v=list[i],a=draft[field];a.includes(v)?a.splice(a.indexOf(v),1):a.push(v)}else draft[field]=draft[field]===i?null:i;
+  chips($(id),list,draft[field],multi,labels);updateScore()});
+toggle("areas",AREAS,"areas",true);toggle("types",TYPES,"types",true);toggle("sleep",SLEEP,"sleep",false,SLEEP);toggle("energy",EN,"energy",false,EN);
+$("note").addEventListener("input",e=>draft.note=e.target.value);
+
+function save(withPass){
+  const k=key(),prev=logs[k]||{};
+  const rec={date:k,score:scoreOf(draft,k).s,pain:draft.pain,areas:[...draft.areas],types:[...draft.types],sleep:draft.sleep,energy:draft.energy,note:draft.note.slice(0,1000),at:Date.now(),
+    plan:{time:draft.time,place:draft.place,need:draft.need},pass:withPass?makePass({...draft,date:k}):(prev.pass||null),done:prev.done||false,after:prev.after||null};
+  logs[k]=rec;lsSave();
+  $("saved").textContent=t(withPass?"savedPass":"savedOnly");
+  put(rec);
+  if(withPass)go("pass");
+}
+$("save-only").addEventListener("click",()=>save(false));
+$("save-pass").addEventListener("click",()=>save(true));
+
+/* ================= Träning ================= */
+function learned(){const p={},D={"Bättre":1,"Samma":0,"Sämre":-1.5};Object.values(logs).forEach(l=>{if(l.pass&&l.after)l.pass.ex.forEach(n=>p[n]=(p[n]||0)+D[l.after])});return p}
+function makePass(d){
+  const pl=d.plan||d,T=pl.time||10,P=pl.place||"c",N=pl.need||"m";
+  const p=d.pain,low=(d.energy!=null&&d.energy<=1)||(d.sleep!=null&&d.sleep<=1);
+  const sc=d.score??scoreOf(d,d.date||key()).s;let tier=band(sc);if(p>=8)tier=0;else if(p>=6)tier=Math.min(tier,1);
+  let need=N,soft=false;if(tier===0&&need==="s"){need="m";soft=true}
+  let m=+(0.6+0.008*sc).toFixed(2);if(p>=8)m=Math.min(m,.8);
+  const target=T*60*(low?.8:1),hurt=(d.areas||[]).filter(a=>a!=="Huvud"),pref=learned();
+  const y=new Date();y.setDate(y.getDate()-1);const yest=new Set(logs[key(y)]?.pass?.ex||[]);
+  const stiff=(d.types||[]).includes("Stel");
+  const ok=e=>{if(!e.p.includes(P))return false;
+    if(e.n==="Lugn promenad")return tier>=2&&T>=20&&need!=="c";
+    if(tier===0)return e.lv===0;
+    if(e.lv===1&&sc<30)return false;
+    if(e.lv===1&&e.a.some(a=>hurt.includes(a)))return false;
+    return true};
+  const score=e=>(e.a.some(a=>hurt.includes(a))?2.5:0)+(e.g===need?3:0)+(pref[e.n]||0)*1.2-(yest.has(e.n)?.6:0)+(stiff&&e.g==="m"?.8:0)+Math.random()*1.2;
+  const pool=EX.filter(ok).sort((a,b)=>score(b)-score(a));
+  const list=[];let total=0,hard=0;let maxHard=Math.max(0,Math.min(5,Math.floor(sc/18)+(need==="s"?1:need==="c"?-1:0)));if(tier===0)maxHard=0;if(p>=6)maxHard=Math.min(maxHard,1);
+  const breath=EX[0];if(!(need==="s"&&T<=10)){list.push(breath);total+=T===5?60:breath.t}
+  const cost=e=>et(e,m);
+  for(const e of pool){if(total>=target-30)break;if(list.includes(e)||e===EX[1])continue;if(e.lv===1&&hard>=maxHard)continue;if(total+cost(e)>target+45)continue;list.push(e);total+=cost(e);if(e.lv)hard++}
+  const scan=EX[1];if((need==="c"||tier===0)&&scan.p.includes(P)&&total+scan.t<=target+90&&!list.includes(scan))list.push(scan);
+  return{tier,score:sc,m,hard,ex:list.map(e=>e.n),time:T,place:P,need:N,soft,low};
+}
+const byId=n=>EX.find(e=>e.n===n);
+function drawPass(){
+  const x=logs[key()],c=$("pass-card");
+  if(!x||!x.pass){c.innerHTML=`<div class="empty"><div class="puff">${esc(t("noPass"))}</div><p>${t("noPassS")}</p><button class="btn b1" id="to-log">${esc(t("toLog"))}</button></div>`;$("to-log").onclick=()=>go("log");return}
+  const T=TIERS[x.pass.tier],ex=x.pass.ex.map(byId).filter(Boolean),mins=Math.max(1,Math.round(ex.reduce((s,e)=>s+et(e,x.pass.m),0)/60));
+  const ps=x.pass,pref=learned(),hurt=(x.areas||[]).filter(a=>a!=="Huvud");
+  const why=[ps.time?t("min",{n:ps.time}):"",ps.place?t("pl_"+ps.place):"",ps.need?t("nd_"+ps.need):"",...hurt.slice(0,1).map(a=>t("spare",{a:L(a).toLowerCase()}))].filter(Boolean);
+  const fav=ex.filter(e=>(pref[e.n]||0)>0&&e!==EX[0]).sort((a,b)=>pref[b.n]-pref[a.n])[0];
+  const anyFb=Object.values(logs).some(l=>l.after);
+  const learnTxt=fav?t("learn",{x:xn(fav)}):anyFb?"":t("learn0");
+  c.innerHTML=`<div class="why">${why.map(w=>`<span>${esc(w)}</span>`).join("")}</div><div class="level" style="background-color:${ps.score!=null?dayCol(ps.score):T.c};color:${ps.score!=null?dayInk(ps.score):T.k}"><div class="pebble"></div><div><b>${esc(T.t)}</b><small>${esc(T.s)} · ${esc(t("approx",{n:mins}))}</small></div></div>
+  ${(()=>{const yp=logs[dayOff(key(),-1)]?.pass;if(!yp||yp.score==null||ps.score==null||!yp.m||!ps.m)return"";const d=ps.score-yp.score,v=Math.round((ps.m/yp.m-1)*100),h=(ps.hard||0)-(yp.hard||0);
+    const parts=[v>0?t("volUp",{p:v}):v<0?t("volDown",{p:-v}):"",h>0?t("hardUp"):h<0?t("hardDown"):""].filter(Boolean);
+    return `<div class="learn vs"><i></i><span><b>${esc(t("sinceY",{d:(d>0?"+":"")+d}))}.</b> ${esc(parts.length?cap(parts[0])+".":cap(t("sameY"))+".")}</span></div>`})()}
+  ${learnTxt?`<div class="learn"><i></i><span>${esc(learnTxt)}</span></div>`:""}
+  ${x.done?`<p class="saved">${esc(t("doneToday")+(x.after?t("feltX",{x:L(x.after)}):"")+t("wellDone"))}</p>`:""}
+  ${ex.map((e,i)=>`<div class="ex"><span class="num">${i+1}</span><div><b>${esc(xn(e))}</b><span>${esc(xh(e))}</span></div><span class="dose">${esc(dose(e,x.pass.m))}</span></div>`).join("")}
+  <div class="acts"><button class="btn b2" id="reroll">${esc(t("reroll"))}</button><button class="btn b1" id="start">${esc(t(x.done?"again":"start"))}</button></div>
+  <div class="safe">${esc(t("safe"))}</div>`;
+  $("reroll").onclick=()=>{x.pass=makePass({...x,plan:x.plan||x.pass});x.at=Date.now();lsSave();put(x);drawPass()};
+  $("start").onclick=()=>play(ex,true,x.pass.m);
+}
+let lf="Alla";
+function drawLib(){
+  const F=["Alla",...AREAS.filter(a=>a!=="Huvud"),"Avslappning"];
+  $("lfilter").innerHTML=F.map(f=>`<button class="chip" data-f="${esc(f)}" aria-pressed="${f===lf}">${esc(L(f))}</button>`).join("");
+  const list=EX.map((e,i)=>({e,i})).filter(({e})=>lf==="Alla"||(lf==="Avslappning"?e.a.includes("alla")&&e.lv===0:e.a.includes(lf)));
+  $("lib").innerHTML=list.map(({e,i})=>`<div class="ex"><span class="num">${i+1}</span><div><b>${esc(xn(e))}${e.lv?"":`<span class="soft">${esc(t("gentle"))}</span>`}</b><span>${esc(xh(e))}</span></div><button class="try" data-x="${i}">${esc(t("try"))}</button></div>`).join("");
+}
+$("lfilter").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){lf=b.dataset.f;drawLib()}});
+$("lib").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(b)play([EX[+b.dataset.x]],false)});
+function drawDone(){
+  const now=new Date(),mk=key(now).slice(0,7);
+  $("mdays").textContent=Object.values(logs).filter(l=>l.done&&l.date.startsWith(mk)).length;
+  $("mdaysL").textContent=t("mdaysL",{m:now.toLocaleDateString(LOC,{month:"long"})});
+  const d=Object.values(logs).filter(l=>l.done&&l.pass).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
+  $("done-list").innerHTML=d.length?d.map(l=>`<div class="hist"><span class="hdot" style="background:${l.pass.score!=null?dayCol(l.pass.score):TIERS[l.pass.tier].c};color:${l.pass.score!=null?dayInk(l.pass.score):TIERS[l.pass.tier].k}">${l.pass.ex.length}</span><div><b>${esc(TIERS[l.pass.tier].t)}</b><span>${esc(fmt(l.date)+(l.after?t("feltAfter",{x:L(l.after)}):""))}</span></div></div>`).join(""):`<p class="sub">${esc(t("doneEmpty"))}</p>`;
+}
+
+/* Spelare */
+let pi=0,pex=[],tick=null,left=0,run=false,whole=false;
+let pm=1;
+function play(ex,w,m){pex=ex;whole=w;pm=w&&m?m:1;pi=0;$("player").hidden=false;step()}
+function stopT(){clearInterval(tick);tick=null;run=false}
+function step(){
+  stopT();const e=pex[pi];left=et(e,pm);
+  $("pstep").textContent=t("stepOf",{a:pi+1,b:pex.length});
+  $("pmid").innerHTML=`<div class="dots">${pex.map((_,i)=>`<i class="${i<=pi?"on":""}"></i>`).join("")}</div>
+   <h2 class="puff" style="font-size:34px">${esc(xn(e))}</h2><p>${esc(xh(e))}</p>
+   <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="var(--line)" stroke-width="8"/><circle id="arc" cx="50" cy="50" r="44" fill="none" stroke="var(--olive)" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0"/></svg><b id="clock"></b></div>
+   ${e.r?`<p>${t("ownPace",{r:esc(dose(e,pm))})}</p>`:""}`;
+  $("pbot").innerHTML=`<button class="btn b2" id="pprev">${esc(t(pi?"back":"skip"))}</button><button class="btn b1" id="pgo">${esc(t("go"))}</button>`;
+  $("pprev").onclick=()=>{if(pi){pi--;step()}else next()};
+  $("pgo").onclick=()=>{if(run){stopT();$("pgo").textContent=t("resume")}else{run=true;$("pgo").textContent=t("pause");tick=setInterval(()=>{left--;clk();if(left<=0){stopT();next()}},1000)}};
+  clk();
+}
+function clk(){const e=pex[pi];$("clock").textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");$("arc").setAttribute("stroke-dashoffset",(276.5*(1-left/et(e,pm))).toFixed(1))}
+function next(){if(pi<pex.length-1){pi++;step()}else finish()}
+function finish(){
+  stopT();$("pstep").textContent=t("done");
+  if(!whole){$("pmid").innerHTML=`<h2 class="puff" style="font-size:40px">${esc(t("fine"))}</h2><p>${esc(t("fineS"))}</p>`;$("pbot").innerHTML=`<span></span><button class="btn b1" id="pok">${esc(t("back"))}</button>`;$("pok").onclick=close;return}
+  $("pmid").innerHTML=`<h2 class="puff" style="font-size:40px">${esc(t("bravo"))}</h2><p>${esc(t("bravoS"))}</p>`;
+  $("pbot").style.gridTemplateColumns="repeat(3,minmax(0,1fr))";
+  $("pbot").innerHTML=["Bättre","Samma","Sämre"].map(x=>`<button class="btn ${x==="Bättre"?"bo":"b2"}" data-a="${x}">${esc(BTN[x][LI])}</button>`).join("");
+  $("pbot").onclick=e=>{const b=e.target.closest("[data-a]");if(!b)return;const x=logs[key()];if(x){x.done=true;x.after=b.dataset.a;x.at=Date.now();lsSave();put(x)}close()};
+}
+function close(){stopT();$("player").hidden=true;$("pbot").onclick=null;$("pbot").style.gridTemplateColumns="";drawPass();drawDone()}
+$("pclose").onclick=close;
+
+/* ================= Lugn ================= */
+let bmin=1,bt=null,bend=0;
+$("tips").innerHTML=TIPS.map(([a,b])=>`<div class="tip"><i></i><div><b>${esc(a)}</b><span>${esc(b)}</span></div></div>`).join("");
+$("blen").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;bmin=+b.dataset.m;[...$("blen").children].forEach(c=>c.setAttribute("aria-pressed",c===b))});
+function bstop(msg){clearTimeout(bt);bt=null;const b=$("bb");b.style.transitionDuration="1s";b.style.transform="scale(.8)";$("bt").textContent=msg||t("ready");$("bgo").textContent=t("bStart");$("bleft").textContent=""}
+function bphase(inhale){
+  if(Date.now()>=bend){bstop(t("bDone"));$("bleft").textContent=t("bDoneS");return}
+  const s=inhale?4:6,b=$("bb");b.style.transitionDuration=s+"s";b.style.transform=inhale?"scale(1.35)":"scale(.8)";
+  $("bt").textContent=t(inhale?"inh":"exh");
+  const m=Math.ceil((bend-Date.now())/60000);$("bleft").textContent=m>1?t("minsLeft",{n:m}):t("lastMin");
+  bt=setTimeout(()=>bphase(!inhale),s*1000);
+}
+$("bgo").addEventListener("click",()=>{if(bt){bstop()}else{bend=Date.now()+bmin*60000;$("bgo").textContent=t("cancel");bphase(true)}});
+
+/* ================= Statistik ================= */
+function inRange(){const out=[];for(let i=range-1;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=key(d);out.push({k,l:logs[k]})}return out}
+function drawPal(){
+  const today=parse(key()),cells=[],start=new Date(today);start.setDate(start.getDate()-27);
+  const wd=[...Array(7)].map((_,i)=>{const d=new Date(2024,0,1+i);return d.toLocaleDateString(LOC,{weekday:"narrow"})});
+  const off=(start.getDay()+6)%7;for(let i=0;i<off;i++)cells.push('<div style="visibility:hidden"></div>');
+  for(let i=0;i<28;i++){const d=new Date(start);d.setDate(d.getDate()+i);const k=key(d),l=logs[k];
+    if(l){const sc=l.score??scoreOf(l,k).s;cells.push(`<div title="${sc}/100"><i style="background:${dayCol(sc)}"></i><b>${d.getDate()}</b></div>`)}
+    else cells.push(`<div class="empty"><i></i><b>${d.getDate()}</b></div>`)}
+  $("pal").innerHTML=wd.map(w=>`<div class="wd">${esc(w)}</div>`).join("")+cells.join("");
+}
+function drawStats(){drawPal();
+  const days=inRange(),got=days.filter(d=>d.l),ps=got.map(d=>d.l.pain);
+  const avg=ps.length?(ps.reduce((a,b)=>a+b,0)/ps.length):null;
+  $("stat-sub").textContent=got.length?t("statN",{a:got.length,b:range}):t("statEmpty");
+  const passes=got.filter(d=>d.l.done).length;
+  $("big").innerHTML=[[avg==null?"·":num(avg),t("avg")],[(()=>{const sc=got.map(d=>d.l.score).filter(v=>v!=null);return sc.length?Math.round(sc.reduce((a,b)=>a+b,0)/sc.length):"·"})(),t("avgScore")],[passes,t("passes")]].map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
+  drawChart(days);
+  const cnt={};got.forEach(d=>(d.l.areas||[]).forEach(a=>cnt[a]=(cnt[a]||0)+1));
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,6),mx=top[0]?.[1]||1;
+  $("bars").innerHTML=top.length?top.map(([a,n])=>`<div class="bar"><span>${esc(L(a))}</span><i style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join(""):`<p class="sub">${esc(t("areasEmpty"))}</p>`;
+  const ins=[],m=a=>a.reduce((s,d)=>s+d.l.pain,0)/a.length;
+  const good=got.filter(d=>d.l.sleep!=null&&d.l.sleep>=3),bad=got.filter(d=>d.l.sleep!=null&&d.l.sleep<=1);
+  if(good.length>=2&&bad.length>=2){const g=m(good),b=m(bad);ins.push(b>g+.5?t("insSleep",{b:num(b),g:num(g)}):t("insSleep0"))}
+  const aft=got.filter(d=>d.l.after);if(aft.length>=2)ins.push(t("insPass",{a:aft.filter(d=>d.l.after==="Bättre").length,b:aft.length}));
+  const half=Math.floor(range/2),a1=days.slice(0,half).filter(d=>d.l),a2=days.slice(half).filter(d=>d.l);
+  if(a1.length>=3&&a2.length>=3){const x=m(a1),y=m(a2);ins.push(t(Math.abs(y-x)<.5?"insFlat":y<x?"insDown":"insUp"))}
+  $("insights").innerHTML=ins.map(s=>`<div class="insight">${esc(s)}</div>`).join("");
+  const recent=Object.values(logs).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,10);
+  $("hist").innerHTML=recent.length?recent.map(l=>`<div class="hist"><span class="hdot" style="background:${col(l.pain)}">${l.pain}</span><div><b>${esc(cap(fmt(l.date)))}</b><span>${esc([(l.areas||[]).map(L).join(", "),l.done?t("passDone"):""].filter(Boolean).join(" · ")||WORDS[l.pain])}</span>${l.note?`<span>”${esc(l.note)}”</span>`:""}</div></div>`).join(""):`<p class="sub">${esc(t("recentEmpty"))}</p>`;
+}
+function drawChart(days){
+  const svg=$("chart"),W=svg.clientWidth||320,H=190,pl=26,pr=8,pt=10,pb=24,iw=W-pl-pr,ih=H-pt-pb;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const x=i=>pl+(days.length<2?iw/2:i*iw/(days.length-1)),y=v=>pt+ih-(v/10)*ih;
+  let g=[0,5,10].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${pl-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--soft)">${v}</text>`).join("");
+  const pts=days.map((d,i)=>d.l?[x(i),y(d.l.pain),d.l.pain]:null).filter(Boolean);
+  if(pts.length>1){let p=`M${pts[0][0]},${pts[0][1]}`;for(let i=1;i<pts.length;i++){const [a,b]=pts[i-1],[c,e]=pts[i],mxx=(a+c)/2;p+=` C${mxx},${b} ${mxx},${e} ${c},${e}`}
+    g+=`<path d="${p} L${pts.at(-1)[0]},${pt+ih} L${pts[0][0]},${pt+ih}Z" fill="#c4949a" opacity=".25"/><path d="${p}" fill="none" stroke="#c4949a" stroke-width="3" stroke-linecap="round"/>`}
+  const r=days.length>40?3:5;
+  g+=pts.map(([a,b,v])=>`<circle cx="${a}" cy="${b}" r="${r}" fill="${col(v)}" stroke="var(--card)" stroke-width="2"/>`).join("");
+  const lab=[0,days.length-1].map(i=>`<text x="${x(i)}" y="${H-6}" text-anchor="${i?"end":"start"}" font-size="12" fill="var(--soft)">${esc(parse(days[i].k).toLocaleDateString(LOC,{day:"numeric",month:"short"}))}</text>`).join("");
+  svg.innerHTML=g+lab+(pts.length?"":`<text x="${W/2}" y="${H/2}" text-anchor="middle" font-size="14" fill="var(--soft)">${esc(t("noLogs"))}</text>`);
+}
+const chartObs=new ResizeObserver(()=>{if(view==="stat")drawChart(inRange())});chartObs.observe($("chart"));
+$("rng").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;range=+b.dataset.d;[...$("rng").children].forEach(c=>c.setAttribute("aria-pressed",c===b));drawStats()});
+
+
+/* ================= Rapport till vården ================= */
+let dl=null;
+function repData(){
+  const days=inRange(),got=days.filter(d=>d.l),ps=got.map(d=>d.l.pain);
+  const cnt=(f)=>{const c={};got.forEach(d=>(d.l[f]||[]).forEach(a=>c[a]=(c[a]||0)+1));return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,6)};
+  const m=a=>a.reduce((s,d)=>s+d.l.pain,0)/a.length;
+  const good=got.filter(d=>d.l.sleep!=null&&d.l.sleep>=3),bad=got.filter(d=>d.l.sleep!=null&&d.l.sleep<=1);
+  const sleep=good.length>=2&&bad.length>=2?(m(bad)>m(good)+.5?t("insSleep",{b:num(m(bad)),g:num(m(good))}):t("insSleep0")):"";
+  const tr=got.filter(d=>d.l.done),af=k=>tr.filter(d=>d.l.after===k).length;
+  return{days,got,n:got.length,avg:ps.length?ps.reduce((a,b)=>a+b,0)/ps.length:null,min:ps.length?Math.min(...ps):null,max:ps.length?Math.max(...ps):null,high:ps.filter(p=>p>=7).length,
+    areas:cnt("areas"),types:cnt("types"),sleep,train:tr.length?t("rTrainTxt",{a:tr.length,b:af("Bättre"),c:af("Samma"),d:af("Sämre")}):"",
+    notes:got.filter(d=>d.l.note).map(d=>({k:d.k,p:d.l.pain,n:d.l.note})).reverse(),
+    from:fmtS(days[0].k),to:fmtS(days.at(-1).k)};
+}
+const fmtS=k=>parse(k).toLocaleDateString(LOC,{day:"numeric",month:"short",year:"numeric"});
+function rChart(days,W){
+  const H=170,pl=22,pr=6,pt=8,pb=20,iw=W-pl-pr,ih=H-pt-pb,x=i=>pl+(days.length<2?iw/2:i*iw/(days.length-1)),y=v=>pt+ih-(v/10)*ih;
+  let g=[0,5,10].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="#eee6e0"/><text x="${pl-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="#6b5c55">${v}</text>`).join("");
+  const pts=days.map((d,i)=>d.l?[x(i),y(d.l.pain)]:null).filter(Boolean);
+  if(pts.length>1)g+=`<polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="#94676b" stroke-width="2"/>`;
+  g+=pts.map(([a,b])=>`<circle cx="${a}" cy="${b}" r="2.6" fill="#4e3f38"/>`).join("");
+  g+=[0,days.length-1].map(i=>`<text x="${x(i)}" y="${H-4}" text-anchor="${i?"end":"start"}" font-size="11" fill="#6b5c55">${esc(fmtS(days[i].k))}</text>`).join("");
+  return`<svg id="rchart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("rChart"))}">${g}</svg>`;
+}
+function drawReport(){
+  const D=repData(),notes=$("rep-notes").checked,W=Math.min(672,($("paper").clientWidth||360)-48);
+  const rows=(list,tot)=>list.map(([a,n])=>`<div class="rrow"><span>${esc(L(a))}</span><i style="width:${n/tot*100}%"></i><em>${esc(t("rOfDays",{n}))}</em></div>`).join("");
+  $("paper").innerHTML=`<h1>${esc(t("rTitle"))}</h1><p class="meta">${esc(t("rPeriod",{a:D.from,b:D.to}))} · June</p>
+   ${D.n?`<div class="kpis"><div><b>${D.n}</b><span>${esc(t("kDays",{n:D.days.length}))}</span></div><div><b>${esc(num(D.avg))}</b><span>${esc(t("kAvg"))}</span></div><div><b>${D.min} / ${D.max}</b><span>${esc(t("kRange"))}</span></div><div><b>${D.high}</b><span>${esc(t("kHigh"))}</span></div></div>
+   <h4>${esc(t("rChart"))}</h4>${rChart(D.days,W)}
+   ${D.areas.length?`<h4>${esc(t("rAreas"))}</h4>${rows(D.areas,D.n)}`:""}
+   ${D.types.length?`<h4>${esc(t("rTypes"))}</h4>${rows(D.types,D.n)}`:""}
+   ${D.sleep?`<h4>${esc(t("rSleepH"))}</h4><p>${esc(D.sleep)}</p>`:""}
+   ${D.train?`<h4>${esc(t("rTrain"))}</h4><p>${esc(D.train)}</p>`:""}
+   ${notes&&D.notes.length?`<h4>${esc(t("rNotesH"))}</h4>${D.notes.slice(0,25).map(n=>`<div class="rnote"><b>${esc(fmtS(n.k))} · ${esc(t("painN",{n:n.p}))}</b>${esc(n.n)}</div>`).join("")}`:""}`
+   :`<p>${esc(t("rNoData"))}</p>`}
+   <p class="disc">${esc(t("disc"))}</p>`;
+}
+$("rep-open").addEventListener("click",()=>{$("report").hidden=false;$("rep-msg").textContent="";drawReport();$("report").scrollTop=0});
+$("rep-close").addEventListener("click",()=>{$("report").hidden=true});
+$("rep-notes").addEventListener("change",drawReport);
+function loadPdfLib(){return window.jspdf?Promise.resolve():new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="vendor/jspdf.umd.min.js";sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+async function makePdf(){
+  await loadPdfLib();const D=repData(),notes=$("rep-notes").checked;
+  const doc=new window.jspdf.jsPDF({unit:"pt",format:"a4"}),W=595,M=48;let y=60;
+  const ink=()=>doc.setTextColor(31,26,23),soft=()=>doc.setTextColor(107,92,85);
+  const need=h=>{if(y+h>800){doc.addPage();y=60}};
+  const h4=txt=>{need(40);y+=14;doc.setFont("helvetica","bold");doc.setFontSize(10);soft();doc.text(txt,M,y);y+=16;ink();doc.setFont("helvetica","normal");doc.setFontSize(11)};
+  const para=txt=>{const ls=doc.splitTextToSize(txt,W-2*M);need(ls.length*15);doc.text(ls,M,y);y+=ls.length*15};
+  doc.setFont("helvetica","bold");doc.setFontSize(24);ink();doc.text(t("rTitle"),M,y);y+=20;
+  doc.setFont("helvetica","normal");doc.setFontSize(11);soft();doc.text(t("rPeriod",{a:D.from,b:D.to})+" · June",M,y);y+=24;ink();
+  if(!D.n){para(t("rNoData"))}else{
+    const k=[[String(D.n),t("kDays",{n:D.days.length})],[num(D.avg),t("kAvg")],[D.min+" / "+D.max,t("kRange")],[String(D.high),t("kHigh")]],cw=(W-2*M-24)/4;
+    k.forEach(([v,l],i)=>{const x0=M+i*(cw+8);doc.setDrawColor(228,220,214);doc.roundedRect(x0,y,cw,54,5,5);doc.setFont("helvetica","bold");doc.setFontSize(16);ink();doc.text(v,x0+8,y+22);doc.setFont("helvetica","normal");doc.setFontSize(8.5);soft();doc.text(doc.splitTextToSize(l,cw-14),x0+8,y+36)});
+    y+=72;ink();
+    h4(t("rChart"));const ch=130,cwid=W-2*M-20,x0=M+20,y0=y,days=D.days,X=i=>x0+(days.length<2?cwid/2:i*cwid/(days.length-1)),Y=v=>y0+ch-(v/10)*ch;
+    doc.setFontSize(8);[0,5,10].forEach(v=>{doc.setDrawColor(238,230,224);doc.line(x0,Y(v),x0+cwid,Y(v));soft();doc.text(String(v),x0-6,Y(v)+3,{align:"right"})});
+    const pts=days.map((d,i)=>d.l?[X(i),Y(d.l.pain)]:null).filter(Boolean);doc.setDrawColor(148,103,107);doc.setLineWidth(1.4);
+    for(let i=1;i<pts.length;i++)doc.line(pts[i-1][0],pts[i-1][1],pts[i][0],pts[i][1]);doc.setFillColor(78,63,56);pts.forEach(p=>doc.circle(p[0],p[1],1.8,"F"));doc.setLineWidth(.5);
+    doc.text(D.from,x0,y0+ch+14);doc.text(D.to,x0+cwid,y0+ch+14,{align:"right"});y=y0+ch+26;ink();doc.setFontSize(11);
+    const bars=(list)=>list.forEach(([a,n])=>{need(18);doc.setFontSize(10.5);ink();doc.text(L(a),M,y);doc.setFillColor(176,131,138);doc.roundedRect(M+120,y-8,(W-2*M-200)*n/D.n,8,3,3,"F");soft();doc.text(t("rOfDays",{n}),W-M,y,{align:"right"});y+=17});
+    if(D.areas.length){h4(t("rAreas"));bars(D.areas)}
+    if(D.types.length){h4(t("rTypes"));bars(D.types)}
+    if(D.sleep){h4(t("rSleepH"));para(D.sleep)}
+    if(D.train){h4(t("rTrain"));para(D.train)}
+    if(notes&&D.notes.length){h4(t("rNotesH"));D.notes.slice(0,25).forEach(n=>{need(34);doc.setFont("helvetica","bold");doc.setFontSize(9);soft();doc.text(fmtS(n.k)+" · "+t("painN",{n:n.p}),M,y);y+=13;doc.setFont("helvetica","normal");doc.setFontSize(10.5);ink();para(n.n);y+=6})}
+  }
+  need(40);y+=16;doc.setFontSize(9);soft();para(t("disc"));
+  return doc.output("arraybuffer");
+}
+$("rep-pdf").addEventListener("click",async()=>{
+  $("rep-msg").textContent="";
+  if(!dl){try{const data=await makePdf();await saveFile("June "+t("rTitle")+" "+key()+".pdf",new Blob([data],{type:"application/pdf"}));}catch(e){if(!(e&&e.name==="AbortError"))$("rep-msg").textContent=t("pdfFail")}return}
+  try{const data=await makePdf();await dl.save({filename:"June "+t("rTitle")+" "+key()+".pdf",data});$("rep-msg").textContent=t("pdfSaved")}
+  catch(e){if(e&&e.code==="declined")return;if(e&&(e.code==="unavailable"||e.code==="host_unavailable"))$("rep-pdf").hidden=true;$("rep-msg").textContent=t("pdfFail")}
+});
+(async()=>{try{if(window.claude?.use){dl=await claude.use("downloads");if(dl)$("rep-pdf").hidden=false}else $("rep-pdf").hidden=false}catch(e){}})();
+async function saveFile(name,blob){
+  try{const f=new File([blob],name,{type:blob.type});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});return}}catch(e){if(e&&e.name==="AbortError")throw e}
+  const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+}
+/* Din data: kopia, inläsning, radering */
+$("d-exp").addEventListener("click",async()=>{$("d-msg").textContent="";
+  try{await saveFile("June "+key()+".json",new Blob([JSON.stringify({app:"June",v:1,exported:new Date().toISOString(),logs,diary})],{type:"application/json"}));$("d-msg").textContent=t("dExpOk")}catch(e){}});
+$("d-imp").addEventListener("change",async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;$("d-msg").textContent="";
+  try{const d=JSON.parse(await f.text());if(!d||d.app!=="June"||typeof d.logs!=="object")throw 0;
+    let n=0;for(const k in d.logs){const l=d.logs[k];if(!l||!/^\d{4}-\d{2}-\d{2}$/.test(k)||typeof l.pain!=="number")continue;if(!logs[k]||(l.at||0)>(logs[k].at||0)){logs[k]=l;n++}}
+    for(const k in (d.diary||{})){const x=d.diary[k];if(x&&x.id&&!diary[k])diary[k]=x}
+    lsSave();loadToday();$("d-msg").textContent=t("dImpOk",{n})}catch(err){$("d-msg").textContent=t("dImpBad")}
+  e.target.value=""});
+let delSure=false;
+$("d-del").addEventListener("click",()=>{const b=$("d-del");
+  if(!delSure){delSure=true;b.classList.add("sure");b.textContent=t("dDelSure");setTimeout(()=>{delSure=false;b.classList.remove("sure");b.textContent=t("dDel")},5000);return}
+  try{["mjuka-dagar-logs-v1","mjuka-dagar-diary-v1","june-intro-hidden"].forEach(k=>localStorage.removeItem(k))}catch(e){}
+  location.reload()});
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+if("serviceWorker" in navigator&&isSecureContext)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+$("privlink").href="privacy.html#"+LANG;
+
+/* ================= Inställningar och intro ================= */
+const IK="june-intro-hidden";
+const introHidden=()=>{try{return localStorage.getItem(IK)==="1"}catch(e){return false}};
+const setIntroHidden=v=>{try{localStorage.setItem(IK,v?"1":"0")}catch(e){}};
+function drawIntro(){$("introcard").hidden=introHidden()||view!=="log";$("set-intro").checked=!introHidden()}
+function openSettings(play){$("settings").hidden=false;$("settings").scrollTop=0;$("vnote").textContent=t("videoNote");drawIntro();
+  if(play){const v=$("introvid");v.play().catch(()=>{})}}
+$("gear").addEventListener("click",()=>openSettings(false));
+$("ic-open").addEventListener("click",()=>openSettings(true));
+$("ic-x").addEventListener("click",()=>{setIntroHidden(true);drawIntro()});
+$("set-close").addEventListener("click",()=>{const v=$("introvid");try{v.pause()}catch(e){}$("settings").hidden=true;drawIntro()});
+$("set-intro").addEventListener("change",e=>{setIntroHidden(!e.target.checked);drawIntro()});
+$("introvid").addEventListener("ended",()=>{setIntroHidden(true);$("set-intro").checked=false});
+
+/* ================= Navigering ================= */
+function go(v){view=v;drawIntro();
+  const H=$("hero");H.dataset.mode=v==="log"?"today":"tab";
+  const tt={diary:["ttDiary","tsDiary"],pass:["ttPass","tsPass"],calm:["ttCalm","tsCalm"],stat:["ttStat","tsStat"]}[v];
+  if(tt){$("tabTitle").textContent=t(tt[0]);$("tabSub").textContent=t(tt[1])}if(v!=="calm"&&bt)bstop();["log","diary","pass","calm","stat"].forEach(n=>{$("v-"+n).hidden=n!==v;document.querySelector(`[data-v=${n}]`).setAttribute("aria-selected",n===v)});
+  if(v==="diary")drawDiary();if(v==="pass"){drawPass();drawLib();drawDone()}if(v==="stat")drawStats();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelector("nav").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(b)go(b.dataset.v)});
+
+/* ================= Lagring ================= */
+function wr(c,id,rec){if(!db||!uid)return;try{db.doc(`data/users/${uid}/${c}/${id}`).set(rec).catch(()=>{})}catch(e){}}
+function put(rec){wr("logs",rec.date,rec)}
+function dput(e){wr("diary",e.id,e)}
+function ddel(id){if(!db||!uid)return;try{db.doc(`data/users/${uid}/diary/${id}`).delete().catch(()=>{})}catch(e){}}
+function redraw(){if(view==="pass"){drawPass();drawDone()}if(view==="stat")drawStats();if(view==="diary")drawDiary()}
+function sync(c,idf,get,set,write){
+  const local={...get()};let first=true;
+  db.collection(`data/users/${uid}/${c}`).onSnapshot(snap=>{
+    const remote={};snap.docs.forEach(d=>{const v=d.data();if(v&&v[idf])remote[v[idf]]=v});
+    if(first&&!snap.metadata?.fromCache){first=false;for(const k in local){if(!remote[k]||(local[k].at||0)>(remote[k].at||0)){remote[k]=local[k];write(local[k])}}set({...remote})}
+    else if(first)set({...get(),...remote});else set({...remote});
+    lsSave();redraw();
+  },()=>{});
+}
+async function cloud(){
+  if(!window.claude?.use)return;
+  try{
+    db=await claude.use("db");const user=await claude.use("user");
+    if(!db||!user){db=null;return}
+    uid=await user.id();if(!uid){db=null;return}
+    sync("logs","date",()=>logs,v=>logs=v,put);
+    sync("diary","id",()=>diary,v=>diary=v,dput);
+  }catch(e){db=null}
+}
+
+/* ================= Start ================= */
+lsLoad();
+$("today-date").textContent=cap(fmt(key()));
+const h=new Date().getHours();$("hello").textContent=t(h<10?"helloM":h<18?"helloD":"helloE")+". "+t("helloQ");
+loadToday();
+drawDiaryForm();
+drawIntro();
+cloud();
+}
+
+
+</script>
+</body>
+</html>
