@@ -5,7 +5,7 @@
   "description": "Movement for people who live with pain.",
   "scripts": {
     "sync": "cap sync",
-    "assets": "capacitor-assets generate --iconBackgroundColor '#dfa3ab' --iconBackgroundColorDark '#dfa3ab' --splashBackgroundColor '#f3ebe5' --splashBackgroundColorDark '#2a2121'"
+    "assets": "capacitor-assets generate --iconBackgroundColor '#4e403b' --iconBackgroundColorDark '#4e403b' --splashBackgroundColor '#4e403b' --splashBackgroundColorDark '#4e403b'"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.3",
