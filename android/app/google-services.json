@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "228775141673",
+    "project_id": "june-ce103",
+    "storage_bucket": "june-ce103.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228775141673:android:4d2a9c3af53f9b2a271738",
+        "android_client_info": {
+          "package_name": "com.junemovement.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "228775141673-v9kiqn327i07s8b3lgbdoh8en32v3ft5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.junemovement.app",
+            "certificate_hash": "8ddcf99a6ee65e582efcb3742f36d81093db75a2"
+          }
+        },
+        {
+          "client_id": "228775141673-ooausgngtcjcupdn8th60ipqikv5aopp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.junemovement.app",
+            "certificate_hash": "ba4390b20183fa8c052bc3c0c73a8b77854b6946"
+          }
+        },
+        {
+          "client_id": "228775141673-o8cgh1301m99ltdfrha06h7n67pd4csm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3cxWJ4NvVauZQ-BClTA17yjIXxhSPCiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "228775141673-o8cgh1301m99ltdfrha06h7n67pd4csm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "228775141673-3di4j71rmlddpjvd5bgc8fv58egfeqq3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.junemovement.app",
+                "app_store_id": "6849605634"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

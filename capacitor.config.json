@@ -3,6 +3,37 @@
   "appName": "June",
   "webDir": "www",
   "backgroundColor": "#dde5ec",
-  "android": { "backgroundColor": "#dde5ec" },
-  "ios": { "backgroundColor": "#dde5ec", "contentInset": "never" }
+  "android": {
+    "backgroundColor": "#dde5ec"
+  },
+  "ios": {
+    "backgroundColor": "#dde5ec",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": false,
+      "providers": [
+        "google.com",
+        "apple.com"
+      ]
+    }
+  },
+  "experimental": {
+    "ios": {
+      "spm": {
+        "swiftToolsVersion": "6.1",
+        "packageOptions": {
+          "@capacitor-firebase/authentication": {
+            "symlink": true
+          }
+        },
+        "packageTraits": {
+          "@capacitor-firebase/authentication": [
+            "Google"
+          ]
+        }
+      }
+    }
+  }
 }

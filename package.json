@@ -8,12 +8,14 @@
     "assets": "capacitor-assets generate --iconBackgroundColor '#4e403b' --iconBackgroundColorDark '#4e403b' --splashBackgroundColor '#4e403b' --splashBackgroundColorDark '#4e403b'"
   },
   "dependencies": {
+    "@capacitor-firebase/authentication": "^8.7.0",
     "@capacitor/android": "^8.6.3",
     "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^8.6.3",
     "@capacitor/filesystem": "^8.1.6",
     "@capacitor/ios": "^8.6.3",
-    "@capacitor/share": "^8.0.3"
+    "@capacitor/share": "^8.0.3",
+    "firebase": "^12.19.0"
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
