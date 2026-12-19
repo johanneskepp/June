@@ -1154,7 +1154,7 @@ async function saveFile(name,blob){
     if(/weak-password/i.test(c))return t("accWeak");
     if(/invalid-email/i.test(c))return t("accBadEm");
     if(/requires-recent-login/i.test(c))return t("accRecent");
-    return t("accErr")};
+    const code=String((e&&(e.code||""))||"").slice(0,40),m=String((e&&e.message)||"").slice(0,90);return t("accErr")+(code||m?" ("+[code,m].filter(Boolean).join(": ")+")":"")};
   const show=u=>{const inn=!!u;$("acc-out").hidden=inn;$("acc-in-box").hidden=!inn;
     $("acc-who").textContent=inn?t("accWho",{e:u.email||u.displayName||"June"}):""};
   const refresh=async()=>{try{const r=await FA.getCurrentUser();show(r&&r.user)}catch(e){show(null)}};
