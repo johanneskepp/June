@@ -1,5 +1,5 @@
 /* June: offline-stöd. Byt VERSION när appen uppdateras så hämtas nya filer. */
-const VERSION = "june-v3";
+const VERSION = "june-v4";
 const SHELL = ["./", "index.html", "privacy.html", "manifest.webmanifest", "poster.jpg",
   "vendor/jspdf.umd.min.js", "icons/icon-192.png", "icons/icon-512.png", "icons/favicon-32.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {
