@@ -996,7 +996,11 @@ $("rep-pdf").addEventListener("click",async()=>{
   catch(e){if(e&&e.code==="declined")return;if(e&&(e.code==="unavailable"||e.code==="host_unavailable"))$("rep-pdf").hidden=true;$("rep-msg").textContent=t("pdfFail")}
 });
 (async()=>{try{if(window.claude?.use){dl=await claude.use("downloads");if(dl)$("rep-pdf").hidden=false}else $("rep-pdf").hidden=false}catch(e){}})();
+const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
+const plug=n=>{const C=window.Capacitor;return (C.Plugins&&C.Plugins[n])||(C.registerPlugin&&C.registerPlugin(n))};
 async function saveFile(name,blob){
+  if(NATIVE){const P={Filesystem:plug("Filesystem"),Share:plug("Share")},b64=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(",")[1]);r.onerror=no;r.readAsDataURL(blob)});
+    const w=await P.Filesystem.writeFile({path:name,data:b64,directory:"CACHE"});await P.Share.share({title:name,files:[w.uri],dialogTitle:name});return}
   try{const f=new File([blob],name,{type:blob.type});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});return}}catch(e){if(e&&e.name==="AbortError")throw e}
   const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
 }
@@ -1015,8 +1019,15 @@ $("d-del").addEventListener("click",()=>{const b=$("d-del");
   try{["mjuka-dagar-logs-v1","mjuka-dagar-diary-v1","june-intro-hidden"].forEach(k=>localStorage.removeItem(k))}catch(e){}
   location.reload()});
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
-if("serviceWorker" in navigator&&isSecureContext)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+if(!NATIVE&&"serviceWorker" in navigator&&isSecureContext)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 $("privlink").href="privacy.html#"+LANG;
+/* Androids bakåtknapp: stäng det som är öppet, annars gå till Idag, annars lämna appen */
+if(NATIVE&&plug("App")){plug("App").addListener("backButton",()=>{
+  if(!$("player").hidden){close();return}
+  if(!$("report").hidden){$("report").hidden=true;return}
+  if(!$("settings").hidden){$("set-close").click();return}
+  if(view!=="log"){go("log");return}
+  plug("App").exitApp()})}
 
 /* ================= Inställningar och intro ================= */
 const IK="june-intro-hidden";

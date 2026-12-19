@@ -1,0 +1,8 @@
+{
+  "appId": "com.junemovement.app",
+  "appName": "June",
+  "webDir": "www",
+  "backgroundColor": "#f3ebe5",
+  "android": { "backgroundColor": "#f3ebe5" },
+  "ios": { "backgroundColor": "#f3ebe5", "contentInset": "never" }
+}

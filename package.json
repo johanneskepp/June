@@ -1,0 +1,22 @@
+{
+  "name": "june",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Movement for people who live with pain.",
+  "scripts": {
+    "sync": "cap sync",
+    "assets": "capacitor-assets generate --iconBackgroundColor '#dfa3ab' --iconBackgroundColorDark '#dfa3ab' --splashBackgroundColor '#f3ebe5' --splashBackgroundColorDark '#2a2121'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/ios": "^8.6.3",
+    "@capacitor/share": "^8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3"
+  }
+}
