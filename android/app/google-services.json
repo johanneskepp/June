@@ -30,6 +30,14 @@
           }
         },
         {
+          "client_id": "228775141673-4ugo0823gutr3s672etn6ih7632griss.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.junemovement.app",
+            "certificate_hash": "e50708714a9b69473708c06876ffe9c318f05b94"
+          }
+        },
+        {
           "client_id": "228775141673-o8cgh1301m99ltdfrha06h7n67pd4csm.apps.googleusercontent.com",
           "client_type": 3
         }
