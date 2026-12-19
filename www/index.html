@@ -99,7 +99,7 @@ header[data-learn="1"] .lk{display:block}
 
 .hr{display:flex;align-items:center;gap:6px}
 .gear{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px;color:inherit}
-.gear svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.gear svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .introcard{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:6px;margin:16px 0 14px;padding:8px;box-shadow:0 14px 30px -20px rgba(78,50,50,.4)}
 .introcard[hidden]{display:none}
 .ic-open{flex:1;display:flex;align-items:center;gap:12px;text-align:left;min-height:56px}
@@ -155,7 +155,7 @@ h2{font-family:"Instrument Serif",serif!important;font-style:italic;font-weight:
 </style>
 <div class="wrap">
 <header id="hero" data-mode="today">
-  <div class="hin"><div class="htop"><img class="mark" src="icons/june-word.png" alt="June" width="160" height="52"><span class="hr"><span id="today-date"></span><button class="gear" id="gear" data-ia="settingsA" aria-label="Inställningar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"/></svg></button></span></div></div>
+  <div class="hin"><div class="htop"><img class="mark" src="icons/june-word.png" alt="June" width="160" height="52"><span class="hr"><span id="today-date"></span><button class="gear" id="gear" data-ia="settingsA" aria-label="Inställningar"><svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button></span></div></div>
   <div class="hero"><div class="bignum" id="pv" aria-live="polite">50</div><div class="lk" id="lk"><b class="lkd" id="lkd"></b><h2 class="lkh" data-i="learnH">June lär känna dig</h2><div class="lkrow" id="lkrow"></div><p class="lks" data-i="learnS"></p></div></div>
   <div class="strip"><small id="pcode"></small><div class="sc"><b id="pv2">50</b><span data-i="of100">av 100</span><em data-i="scoreL">Dagsform</em></div></div>
   <div class="hin tabhead"><h1 id="tabTitle"></h1><p id="tabSub"></p><span class="chipday" id="chipday"></span></div>
@@ -480,10 +480,10 @@ input[type=search]{width:100%;min-height:48px;border-radius:999px;border:2px sol
 @font-face{font-family:'Fraunces';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/fraunces-latin-400-normal.woff2') format('woff2')}
 
 :root{
---bg:light-dark(#f0efe2,#26211f);--bg2:light-dark(#e6e4d4,#332c29);--card:light-dark(#f8f7ef,#2f2926);
---ink:light-dark(#4e403b,#f0efe2);--soft:light-dark(#7c7068,#bdb5a8);--line:light-dark(#e2dfcf,#443a36);
+--bg:light-dark(#dde5ec,#232729);--bg2:light-dark(#eef2f5,#323739);--card:light-dark(#fcfcf8,#2c3032);
+--ink:light-dark(#4e403b,#f0efe2);--soft:light-dark(#7c7068,#bdb5a8);--line:light-dark(#e3e8ec,#40464a);
 --choc:#4e403b;--blue:#a3b4c4;--olive:#8d8b55;--cream:#f0efe2;
---blush:light-dark(#e3e8ec,#3a3d40);--sel:light-dark(#4e403b,#f0efe2);--selink:light-dark(#f0efe2,#4e403b);
+--blush:light-dark(#e9eef2,#363b3e);--sel:light-dark(#4e403b,#f0efe2);--selink:light-dark(#f0efe2,#4e403b);
 --serif:"Fraunces",Georgia,serif;--sans:"Figtree",system-ui,sans-serif}
 body{font-family:var(--sans)!important;background:var(--bg)!important;letter-spacing:.1px}
 body::after{opacity:.1}
@@ -503,7 +503,7 @@ header{background:radial-gradient(60% 70% at 15% 10%,rgba(255,255,255,.14),trans
 .tabhead .chipday{background:var(--card)!important;color:var(--ink)!important}
 /* meny i palettens färger */
 nav button{background:linear-gradient(var(--sw) 0 62px,var(--card) 62px)!important;color:var(--ink)!important;box-shadow:0 -4px 14px rgba(40,30,25,.12)!important}
-nav button:nth-child(1){--sw:#a3b4c4}nav button:nth-child(2){--sw:#e6e4d4}nav button:nth-child(3){--sw:#8d8b55}nav button:nth-child(4){--sw:#c6d1dc}nav button:nth-child(5){--sw:#4e403b}
+nav button:nth-child(1){--sw:#a3b4c4}nav button:nth-child(2){--sw:#f0efe2}nav button:nth-child(3){--sw:#8d8b55}nav button:nth-child(4){--sw:#c6d1dc}nav button:nth-child(5){--sw:#4e403b}
 nav button:nth-child(2) svg,nav button:nth-child(4) svg{stroke:#4e403b!important}
 nav button span{font-weight:600!important;letter-spacing:.2px}
 /* lugnare kort */
@@ -519,13 +519,13 @@ nav button span{font-weight:600!important;letter-spacing:.2px}
 .mood{background:#dfe6ec!important;color:#4e403b!important}
 .dz.sure{background:#4e403b!important;color:#f0efe2!important}
 .srow input{accent-color:#8d8b55}
-input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,#e3e1d1,#a3b4c4,#8d8b55,#4e403b)!important}
-input[type=range]::-moz-range-track{background:linear-gradient(90deg,#e3e1d1,#a3b4c4,#8d8b55,#4e403b)!important}
+input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,#f0efe2,#a3b4c4,#8d8b55,#4e403b)!important}
+input[type=range]::-moz-range-track{background:linear-gradient(90deg,#f0efe2,#a3b4c4,#8d8b55,#4e403b)!important}
 input[type=range]::-webkit-slider-thumb{background:#fbfaf4!important}
 .breath{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0025 .03' numOctaves='4' seed='5'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.5 0 0 0 -.62'/%3E%3C/filter%3E%3Crect x='-300' y='-300' width='1200' height='1200' filter='url(%23p)' transform='rotate(-32 300 300)'/%3E%3C/svg%3E") center/cover,linear-gradient(150deg,#cdd7e0,#a3b4c4 65%,#93a5b6)!important}
 .bb{box-shadow:inset -12px -16px 28px rgba(80,90,100,.18),inset 10px 12px 22px rgba(255,255,255,.8),0 20px 40px rgba(60,70,85,.28)!important}
 .breath b{color:#4e403b!important}
-#introvid{background:#e6e4d4!important}
+#introvid{background:#c6d1dc!important}
 .rrow i{background:#8d8b55!important}
 .dose{color:var(--olive)!important}
 .saved{color:var(--olive)!important}
@@ -551,6 +551,8 @@ details.fold[open]>summary{margin-bottom:12px}
 .mt{display:flex;flex-direction:column;line-height:1.3}
 .mt .plansum{font-weight:600;font-size:14px}
 .mt .plansum:empty{display:none}
+.pace{border-left:4px solid var(--olive);background:var(--card);border-radius:4px;padding:10px 14px;margin:0 0 12px;font-size:15px;box-shadow:0 0 0 1px var(--line) inset}
+.pace b{display:block;font-weight:700;margin-bottom:2px}
 .ex.fx{cursor:pointer}
 .ex.fx>div>span{display:none}
 .ex.fx[aria-expanded=true]>div>span{display:block}
@@ -607,7 +609,7 @@ insSleep:"Efter nätter med dålig sömn ligger värken i snitt på {b}, mot {g}
 insPass:"{a} av {b} pass har fått kroppen att kännas bättre efteråt.",insFlat:"Värken har legat ganska stabilt under perioden.",insDown:"Värken har gått ner jämfört med början av perioden.",insUp:"Värken har varit högre på sistone. Det betyder inte att du har gjort något fel.",
 recentH:"Senaste dagarna",passDone:"pass gjort",recentEmpty:"Här samlas dina dagar.",noLogs:"Inga loggar i perioden",
 foot:"June är ett stöd i vardagen, inte en vårdkontakt. Vid ny, förändrad eller kraftigt ökad värk, kontakta 1177 eller din vårdcentral.",
-reps:"{n} st",level:"Nivå {n}",side:"{n} per sida",leg:"{n} per ben",dir:"{n} per håll"},
+pace:"En bra dag. Passet är redan anpassat efter den, så stanna när det är slut, även om du har mer att ge. Då finns kraften kvar imorgon.",paceDone:"Bra gjort. Spara resten av energin till imorgon, även om dagen känns lätt.",crash:"Igår orkade du mycket och idag är kroppen tröttare. Det är vanligt. På bra dagar kan det hjälpa att stanna innan du blir trött.",paceH:"Hushålla med energin",reps:"{n} st",level:"Nivå {n}",side:"{n} per sida",leg:"{n} per ben",dir:"{n} per håll"},
 
 en:{app:"June",dataH:"Your data",dataS:"Everything you log is stored only on this phone. No account, no server.",dExp:"Save a copy",dImp:"Load a copy",dDel:"Delete all data",dDelSure:"Sure? Tap again to delete everything",dExpOk:"Your copy has been saved.",dImpOk:"Done. {n} days loaded.",dImpBad:"The file couldn't be read. Choose a copy saved by June.",privL:"Privacy policy",setH:"Settings",settingsA:"Settings",setVideo:"How June works",setVideoS:"One minute on your day score, workouts and report.",introCard:"See how June works",introLen:"Film, 1 min",hideA:"Hide",setIntroT:"Show the intro card on the home screen",setLangH:"Language",setLangS:"June follows your phone's language: Swedish, English or Spanish. Other languages show in English.",setAboutH:"About June",videoNote:"",learnH:"June is getting to know you",learnS:"After seven days your day score becomes fully personal, built on how your body usually feels.",learnDay:"Day {n} of 7",prelim:"provisional",palH:"Your month in colour",palSub:"Each swatch is a day. A lighter colour means an easier day.",ttDiary:"Journal",ttPass:"Movement",ttCalm:"Breathe",ttStat:"Your pattern",tsDiary:"Just for you.",tsPass:"Built for today.",tsCalm:"A calm you can carry with you.",tsStat:"What your body tells you over time.",dayLevel:"level {n} of 10",sinceY:"{d} since yesterday",vsY:"Compared with yesterday: {d} points",volUp:"{p}% more volume",volDown:"{p}% lighter",hardUp:"more strength exercises",hardDown:"fewer strength exercises",sameY:"same setup as yesterday",scoreL:"Day score",of100:"of 100",painL:"Pain",learnN:"June is getting to know you, {n} of 7 days",personal:"Personal to you",fPainLow:"less pain than usual",fPainHigh:"more pain than usual",fSleepP:"good sleep",fSleepM:"light sleep",fEnP:"good energy",fEnM:"low energy",fRec:"recovering from yesterday's workout",fUp:"better days lately",fDown:"harder days lately",avgScore:"average day score",
 repH:"Report for your care team",repSub:"Bring a clear summary of your pain to your doctor or physiotherapist.",repOpen:"Create report",close:"Close",repPdf:"Download PDF",repNotes:"Include my notes",
@@ -635,7 +637,7 @@ insSleep:"After nights of poor sleep your pain averages {b}, compared with {g} a
 insPass:"{a} of {b} workouts left your body feeling better afterwards.",insFlat:"Your pain has been fairly stable over this period.",insDown:"Your pain has gone down since the start of this period.",insUp:"Your pain has been higher lately. That doesn't mean you've done anything wrong.",
 recentH:"Recent days",passDone:"workout done",recentEmpty:"Your days will collect here.",noLogs:"No logs in this period",
 foot:"June is everyday support, not a substitute for care. If your pain is new, has changed or has got much worse, contact your doctor or local health service.",
-reps:"{n} reps",level:"Level {n}",side:"{n} per side",leg:"{n} per leg",dir:"{n} each way"},
+pace:"A good day. Today's workout already makes use of it, so stop when it ends, even if you have more to give. That keeps energy for tomorrow.",paceDone:"Well done. Save the rest of your energy for tomorrow, even if today feels easy.",crash:"Yesterday you did a lot and today your body is more tired. That is common. On good days it can help to stop before you get tired.",paceH:"Pace yourself",reps:"{n} reps",level:"Level {n}",side:"{n} per side",leg:"{n} per leg",dir:"{n} each way"},
 
 es:{app:"June",dataH:"Tus datos",dataS:"Todo lo que registras se guarda solo en este teléfono. Sin cuenta, sin servidor.",dExp:"Guardar una copia",dImp:"Cargar una copia",dDel:"Borrar todos los datos",dDelSure:"¿Seguro? Pulsa otra vez para borrarlo todo",dExpOk:"Tu copia se ha guardado.",dImpOk:"Listo. Se han cargado {n} días.",dImpBad:"No se ha podido leer el archivo. Elige una copia guardada por June.",privL:"Política de privacidad",setH:"Ajustes",settingsA:"Ajustes",setVideo:"Cómo funciona June",setVideoS:"Un minuto sobre tu forma del día, las sesiones y el informe.",introCard:"Mira cómo funciona June",introLen:"Vídeo, 1 min",hideA:"Ocultar",setIntroT:"Mostrar la tarjeta de introducción en el inicio",setLangH:"Idioma",setLangS:"June sigue el idioma de tu teléfono: sueco, inglés o español. Otros idiomas se muestran en inglés.",setAboutH:"Sobre June",videoNote:"El vídeo está en inglés.",learnH:"June te está conociendo",learnS:"Después de siete días tu forma del día será totalmente personal, basada en cómo suele estar tu cuerpo.",learnDay:"Día {n} de 7",prelim:"provisional",palH:"Tu mes en colores",palSub:"Cada muestra es un día. Un color más claro es un día más ligero.",ttDiary:"Diario",ttPass:"Movimiento",ttCalm:"Respira",ttStat:"Tu patrón",tsDiary:"Solo para ti.",tsPass:"Pensado para hoy.",tsCalm:"Una calma que puedes llevar contigo.",tsStat:"Lo que tu cuerpo cuenta con el tiempo.",dayLevel:"nivel {n} de 10",sinceY:"{d} desde ayer",vsY:"Comparado con ayer: {d} puntos",volUp:"{p} % más volumen",volDown:"{p} % más suave",hardUp:"más ejercicios de fuerza",hardDown:"menos ejercicios de fuerza",sameY:"mismo planteamiento que ayer",scoreL:"Forma del día",of100:"de 100",painL:"Dolor",learnN:"June te está conociendo, {n} de 7 días",personal:"Personal para ti",fPainLow:"menos dolor de lo habitual",fPainHigh:"más dolor de lo habitual",fSleepP:"buen sueño",fSleepM:"sueño ligero",fEnP:"buena energía",fEnM:"poca energía",fRec:"recuperación tras la sesión de ayer",fUp:"mejores días últimamente",fDown:"días más duros últimamente",avgScore:"forma media del día",
 repH:"Informe para tu equipo médico",repSub:"Lleva un resumen claro de tu dolor a tu médico o fisioterapeuta.",repOpen:"Crear informe",close:"Cerrar",repPdf:"Descargar PDF",repNotes:"Incluir mis notas",
@@ -663,7 +665,7 @@ insSleep:"Tras noches de mal sueño, tu dolor medio es {b}, frente a {g} tras no
 insPass:"{a} de {b} sesiones te han dejado mejor después.",insFlat:"Tu dolor se ha mantenido bastante estable en este periodo.",insDown:"Tu dolor ha bajado desde el inicio del periodo.",insUp:"Tu dolor ha estado más alto últimamente. Eso no significa que hayas hecho nada mal.",
 recentH:"Últimos días",passDone:"sesión hecha",recentEmpty:"Aquí se reunirán tus días.",noLogs:"No hay registros en este periodo",
 foot:"June es un apoyo para el día a día, no sustituye la atención médica. Si el dolor es nuevo, ha cambiado o ha empeorado mucho, contacta con tu médico o centro de salud.",
-reps:"{n} rep.",level:"Nivel {n}",side:"{n} por lado",leg:"{n} por pierna",dir:"{n} en cada sentido"}
+pace:"Un buen día. La sesión ya está adaptada a él, así que para cuando termine, aunque te quede energía. Así la tendrás también mañana.",paceDone:"Bien hecho. Guarda el resto de la energía para mañana, aunque hoy te sientas bien.",crash:"Ayer hiciste mucho y hoy tu cuerpo está más cansado. Es algo común. En los días buenos puede ayudar parar antes de cansarte.",paceH:"Dosifica tu energía",reps:"{n} rep.",level:"Nivel {n}",side:"{n} por lado",leg:"{n} por pierna",dir:"{n} en cada sentido"}
 };
 const t=(k,p)=>{let s=(S[LANG][k]??S.en[k]??k);if(p)for(const x in p)s=s.split("{"+x+"}").join(p[x]);return s};
 
@@ -903,6 +905,9 @@ function drawPass(){
   ${(()=>{const yp=logs[dayOff(key(),-1)]?.pass;if(!yp||yp.score==null||ps.score==null||!yp.m||!ps.m)return"";const d=ps.score-yp.score,v=Math.round((ps.m/yp.m-1)*100),h=(ps.hard||0)-(yp.hard||0);
     const parts=[v>0?t("volUp",{p:v}):v<0?t("volDown",{p:-v}):"",h>0?t("hardUp"):h<0?t("hardDown"):""].filter(Boolean);
     return `<div class="learn vs"><i></i><span><b>${esc(t("sinceY",{d:(d>0?"+":"")+d}))}.</b> ${esc(parts.length?cap(parts[0])+".":cap(t("sameY"))+".")}</span></div>`})()}
+  ${(()=>{const y=logs[dayOff(key(),-1)],hi=(ps.score!=null&&ps.score>=70)||(x.energy!=null&&x.energy>=4)||((x.energy??0)>=3&&(ps.score??0)>=60);
+    const crash=y&&y.done&&y.pass&&y.pass.tier>=2&&y.score!=null&&x.score!=null&&x.score<=y.score-15;
+    const msg=crash?t("crash"):hi?t(x.done?"paceDone":"pace"):"";return msg?`<div class="pace"><b>${esc(t("paceH"))}</b><span>${esc(msg)}</span></div>`:""})()}
   ${learnTxt?`<div class="learn"><i></i><span>${esc(learnTxt)}</span></div>`:""}
   ${x.done?`<p class="saved">${esc(t("doneToday")+(x.after?t("feltX",{x:L(x.after)}):"")+t("wellDone"))}</p>`:""}
   ${ex.map((e,i)=>`<div class="ex fx" tabindex="0" role="button" aria-expanded="false"><span class="num">${i+1}</span><div><b>${esc(xn(e))}</b><span>${esc(xh(e))}</span></div><span class="dose">${esc(dose(e,x.pass.m))}</span></div>`).join("")}
