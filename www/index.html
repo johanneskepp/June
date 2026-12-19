@@ -1160,7 +1160,11 @@ async function saveFile(name,blob){
   const refresh=async()=>{try{const r=await FA.getCurrentUser();show(r&&r.user)}catch(e){show(null)}};
   window.__accRefresh=refresh;refresh();
   const run=async(f,ok)=>{msg("");try{await f();await refresh();if(ok)msg(t(ok))}catch(e){msg(errText(e))}};
-  $("acc-google").addEventListener("click",()=>run(()=>FA.signInWithGoogle(),"accHi"));
+  const isCancel=e=>/cancel|canceled|cancelled|12501|1001/i.test(String((e&&(e.code||e.message))||""));
+  $("acc-google").addEventListener("click",()=>run(async()=>{
+    if(IOS)return FA.signInWithGoogle();
+    try{return await FA.signInWithGoogle()}catch(e){if(isCancel(e))throw e;return FA.signInWithGoogle({useCredentialManager:false})}
+  },"accHi"));
   $("acc-apple").addEventListener("click",()=>run(()=>FA.signInWithApple(),"accHi"));
   const creds=()=>({email:$("acc-em").value.trim(),password:$("acc-pw").value});
   $("acc-form").addEventListener("submit",e=>{e.preventDefault();const c=creds();if(!c.email){msg(t("accNeedEm"));return}run(()=>FA.signInWithEmailAndPassword(c),"accHi")});
