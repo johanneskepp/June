@@ -11,6 +11,9 @@ on:
       - '.github/workflows/**'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -64,6 +67,16 @@ jobs:
         with:
           name: june-play-bundle
           path: android/app/build/outputs/bundle/release/app-release.aab
+
+      # Varje signerat paket läggs också ut som en release, så att det kan hämtas och laddas upp för hand.
+      - name: Publish the bundle as a GitHub release
+        if: ${{ hashFiles('android/app/build/outputs/bundle/release/*.aab') != '' && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/bundle/release/app-release.aab "june-${{ github.run_number }}.aab"
+          gh release create "build-${{ github.run_number }}" "june-${{ github.run_number }}.aab" \
+            --title "June build ${{ github.run_number }}" --notes "Signerat paket för Google Play." --prerelease
 
       - name: Upload to Google Play internal testing
         if: ${{ env.HAS_PLAY == 'true' && env.HAS_KEY == 'true' && github.ref == 'refs/heads/main' }}
