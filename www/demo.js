@@ -77,5 +77,8 @@
     await tap("nav [data-v='log']"); await W(3000);
     console.log("demo: done");
   }
-  window.addEventListener("load", () => run());
+  window.addEventListener("load", () => {
+    let n = 0; try { n = +localStorage.getItem("demoBoot") || 0; localStorage.setItem("demoBoot", n + 1); } catch (e) {}
+    if (n >= 1) run(); // första starten värmer bara upp simulatorn
+  });
 })();

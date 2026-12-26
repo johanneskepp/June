@@ -43,13 +43,19 @@ jobs:
           xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
           xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/App.app
           sleep 20
+      - name: Warm up (first launch, not recorded)
+        run: |
+          xcrun simctl launch "$UDID" com.junemovement.app
+          sleep 180
+          xcrun simctl terminate "$UDID" com.junemovement.app || true
+          sleep 5
       - name: Record the app
         run: |
           xcrun simctl io "$UDID" recordVideo --codec=h264 --force june-review.mp4 &
           REC=$!
           sleep 3
           xcrun simctl launch "$UDID" com.junemovement.app
-          sleep 112
+          sleep 260
           xcrun simctl io "$UDID" screenshot last.png
           kill -INT $REC; wait $REC || true
           ls -la june-review.mp4 last.png
