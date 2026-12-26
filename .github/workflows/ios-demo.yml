@@ -1,0 +1,61 @@
+name: iOS demo recording
+on:
+  push:
+    branches: [demo-video]
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - name: Use the newest Xcode
+        run: |
+          X=$(ls -d /Applications/Xcode_2[6-9]*.app 2>/dev/null | sort -V | tail -1)
+          sudo xcode-select -s "$X/Contents/Developer" && xcodebuild -version
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Turn on demo mode (this build only)
+        run: sed -i '' 's#</body>#<script src="demo.js"></script></body>#' www/index.html && grep -c demo.js www/index.html
+      - run: npx cap sync ios
+      - name: Build for the simulator
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug \
+            -sdk iphonesimulator -derivedDataPath build -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -20
+          ls build/Build/Products/Debug-iphonesimulator/
+      - name: Boot an iPhone with the newest iOS
+        run: |
+          xcrun simctl list runtimes
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import sys,json
+          d=json.load(sys.stdin)['devices']
+          ios=sorted([k for k in d if 'iOS' in k], key=lambda k:[int(x) for x in k.split('iOS-')[1].split('-')])
+          devs=[x for x in d[ios[-1]] if x['name'].startswith('iPhone') and 'Pro' not in x['name'] and 'Plus' not in x['name'] and 'Air' not in x['name']] or [x for x in d[ios[-1]] if x['name'].startswith('iPhone')]
+          print(devs[0]['udid']); print(devs[0]['name'], ios[-1], file=sys.stderr)")
+          echo "UDID=$UDID" >> $GITHUB_ENV
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl ui "$UDID" appearance light
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/App.app
+          sleep 20
+      - name: Record the app
+        run: |
+          xcrun simctl io "$UDID" recordVideo --codec=h264 --force june-review.mp4 &
+          REC=$!
+          sleep 3
+          xcrun simctl launch "$UDID" com.junemovement.app
+          sleep 112
+          xcrun simctl io "$UDID" screenshot last.png
+          kill -INT $REC; wait $REC || true
+          ls -la june-review.mp4 last.png
+      - name: Publish the recording
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "demo-${{ github.run_number }}" june-review.mp4 last.png --prerelease \
+            --target "${{ github.sha }}" --title "App Review demo ${{ github.run_number }}" --notes "Simulator recording of June 1.0 for App Review."
